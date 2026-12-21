@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Security and compliance · PharmaAI guide</title><link rel="stylesheet" href="style.css"></head>
+<body><nav class="side" aria-label="Guides"><img src="logo.png" alt=""><b>HariShankara PharmaAI<br>User guide</b><a href="index.html">All modules</a><a href="home.html">Home and getting around</a><a href="new-sale.html">New sale</a><a href="invoices-returns.html">Invoices and returns</a><a href="checkout-payments.html">Checkout and payments</a><a href="prescriptions.html">Prescriptions</a><a href="customers.html">Customers and patients</a><a href="find-product.html">Find a product</a><a href="stock.html">Stock</a><a href="expiry-recalls.html">Expiry and recalls</a><a href="stock-control.html">Stock control</a><a href="warehouses.html">Warehouses</a><a href="purchasing.html">Purchasing</a><a href="requisitions.html">Requisitions</a><a href="goods-receiving.html">Goods receiving</a><a href="supplier-invoices.html">Supplier invoices</a><a href="replenishment.html">Replenishment</a><a href="suppliers.html">Suppliers</a><a href="supplier-terms.html">Supplier terms</a><a href="pricing.html">Prices and offers</a><a href="catalogue.html">Catalogue</a><a href="categories.html">Categories</a><a href="document-review.html">Document review</a><a href="reports.html">Reports</a><a href="operations.html">Operations</a><a href="users.html">Users</a><a href="roles.html">Roles</a><a href="audit-trail.html">Audit trail</a><a href="security.html" aria-current="page">Security and compliance</a><a href="monitoring.html">Monitoring</a><a href="mvp-pilot.html">MVP and pilot</a><a href="pilot-readiness.html">Pilot readiness</a></nav><main><article>
+<h1 id="security-and-compliance">Security and compliance</h1>
+<p><strong>Menu:</strong> Administration → Security</p>
+<p>This screen keeps your security records: incidents, connections to partners, compliance evidence, backups and system changes. It is mainly for administrators and managers.</p>
+<blockquote><p>The pictures in this guide use sample data. What you can do depends on your role; see <a href="#who-can-do-what">Who can do what</a>.</p></blockquote>
+<p><strong>These are records. The screen does not take backups, install changes or decide whether you meet any law.</strong></p>
+<h2 id="contents">Contents</h2>
+<ol><li><a href="#1-overview">Overview</a></li><li><a href="#2-incidents">Incidents</a></li><li><a href="#3-integrations">Integrations</a></li><li><a href="#4-compliance-register">Compliance register</a></li><li><a href="#5-backups">Backups</a></li><li><a href="#6-changes">Changes</a></li><li><a href="#7-audit-search">Audit search</a></li></ol>
+<h2 id="1-overview">1. Overview</h2>
+<p><a class="shot" href="images/security/01-overview.png"><img src="images/security/01-overview.png" alt="Overview" loading="lazy"></a></p>
+<p><strong>What needs attention</strong> lists warnings, such as users without two-step verification, open serious incidents or missing backups. Deal with those marked <strong>Serious</strong> first. <strong>Numbers</strong> gives a short summary.</p>
+<h2 id="2-incidents">2. Incidents</h2>
+<p>An incident is anything that may have put your data or system at risk, such as a lost phone or a computer left signed in.</p>
+<p><a class="shot" href="images/security/02-incidents.png"><img src="images/security/02-incidents.png" alt="Incidents" loading="lazy"></a></p>
+<p><strong>Report one:</strong> say what happened, add details, choose how serious it is and what kind, tick <strong>Personal data is involved</strong> if it is, and press <strong>Report</strong>.</p>
+<p>If personal data is involved, ask your legal adviser whether anyone must be told. The app does not send any notice.</p>
+<p><strong>Move it forward</strong> with the buttons beside it:</p>
+<div class="table"><table><thead><tr><th>Button</th><th>Press it when</th></tr></thead><tbody><tr><td><strong>INVESTIGATING</strong></td><td>Someone is finding out what happened</td></tr><tr><td><strong>CONTAINED</strong></td><td>It can do no more harm for now</td></tr><tr><td><strong>RESOLVED</strong></td><td>It is fixed. First type how, in the box under the list</td></tr><tr><td><strong>CLOSED</strong></td><td>Shown after resolving. Nothing can be changed afterwards</td></tr></tbody></table></div>
+<h2 id="3-integrations">3. Integrations</h2>
+<p>An integration is a connection with a partner's system. Set one up only with the person who looks after that system.</p>
+<ol><li>Type a <strong>Key</strong> and a <strong>Name</strong>, and choose the direction. An outgoing one also needs the partner's <code>https</code> address.</li><li>Press <strong>Create (starts switched off)</strong>.</li><li><strong>Copy the secret shown.</strong> It cannot be shown again. Give it to the partner privately, then press <strong>I have copied it</strong>.</li></ol>
+<p><a class="shot" href="images/security/03-integration.png"><img src="images/security/03-integration.png" alt="The secret, shown once" loading="lazy"></a></p>
+<ol><li>When the partner is ready, press <strong>Switch on</strong>.</li></ol>
+<p><a class="shot" href="images/security/04-integrations.png"><img src="images/security/04-integrations.png" alt="Integrations" loading="lazy"></a></p>
+<p><strong>New secret</strong> replaces the secret; the old one works for another 24 hours. <strong>Switch off</strong> and <strong>New secret</strong> act at once, without asking you to confirm.</p>
+<h2 id="4-compliance-register">4. Compliance register</h2>
+<p>The register holds the rules your pharmacy chooses to follow (controls) and the proof that they are followed (evidence). It starts empty.</p>
+<p><a class="shot" href="images/security/05-compliance.png"><img src="images/security/05-compliance.png" alt="Compliance register" loading="lazy"></a></p>
+<ol><li>Under <strong>Add or change a control</strong>, fill in the code, title, requirement, law or policy and status, then press <strong>Save control</strong>.</li><li>Under <strong>Record evidence</strong>, type the control's code, what the evidence shows and, if it expires, a date. Press <strong>Record evidence</strong>.</li><li><strong>Another person</strong> checks it and presses <strong>Approve</strong>, or types a reason and presses <strong>Refuse</strong>. You cannot approve your own evidence.</li></ol>
+<p>To change a control, save it again with the same code. An approved line means a second person accepted the evidence. It is not a certificate.</p>
+<h2 id="5-backups">5. Backups</h2>
+<p><a class="shot" href="images/security/07-backups.png"><img src="images/security/07-backups.png" alt="Backups" loading="lazy"></a></p>
+<p>After a backup has been taken, type <strong>Where it is kept</strong>, tick whether it is encrypted, and press <strong>Record backup (taken now)</strong>.</p>
+<p>A backup counts only after a test has shown it can be restored. When someone has restored a backup to check it, record the test under <strong>Record a restore test</strong>:</p>
+<ol><li>Choose <strong>Which backup</strong> and the <strong>Result</strong>.</li><li>Give the time it was tested, or leave it empty for now.</li><li>If you know them, add how many minutes the restore took and how many minutes of data were lost.</li><li>Press <strong>Record restore test</strong>.</li></ol>
+<p>Record a failed test too. <strong>Overview</strong> warns you until a later test passes.</p>
+<p><a class="shot" href="images/security/06-restored.png"><img src="images/security/06-restored.png" alt="After a restore test" loading="lazy"></a></p>
+<p>The app does not restore anything itself.</p>
+<h2 id="6-changes">6. Changes</h2>
+<p>Use this to ask for and approve updates to the system.</p>
+<p><a class="shot" href="images/security/08-changes.png"><img src="images/security/08-changes.png" alt="Changes" loading="lazy"></a></p>
+<ol><li>Choose where (<strong>Production</strong> is the live system), give the version and what changes. For production, say how to undo it.</li><li>Press <strong>Ask for approval</strong>.</li><li>An approver presses <strong>Approve</strong>, or types a reason and presses <strong>Refuse</strong>. A production change must be decided by someone other than the person who asked.</li><li>After the update is done, press <strong>Mark as deployed</strong>. If it is undone, type why and press <strong>Roll back</strong>.</li></ol>
+<h2 id="7-audit-search">7. Audit search</h2>
+<p>Type the start of an action, such as <code>auth.</code>, and press <strong>Search</strong>. See <a href="audit-trail.html#3-search-by-action">Audit trail</a>. This search does not show who did it; the Audit trail screen does.</p>
+<h2 id="using-a-phone">Using a phone</h2>
+<p>The tabs wrap onto several lines.</p>
+<img src="images/security/09-phone.png" alt="Security on a phone" width="300">
+<h2 id="who-can-do-what">Who can do what</h2>
+<div class="table"><table><thead><tr><th>To do this</th><th>You need permission to</th></tr></thead><tbody><tr><td>Open the screen</td><td>View security records</td></tr><tr><td>Report and move incidents</td><td>Manage incidents</td></tr><tr><td>Set up integrations</td><td>Manage integrations</td></tr><tr><td>Add controls and evidence</td><td>Manage compliance</td></tr><tr><td>Approve evidence</td><td>Approve evidence</td></tr><tr><td>Record backups</td><td>Record backups</td></tr><tr><td>Ask for a change</td><td>Request changes</td></tr><tr><td>Approve and mark changes</td><td>Approve changes</td></tr></tbody></table></div>
+</article></main></body></html>

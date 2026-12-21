@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Users · PharmaAI guide</title><link rel="stylesheet" href="style.css"></head>
+<body><nav class="side" aria-label="Guides"><img src="logo.png" alt=""><b>HariShankara PharmaAI<br>User guide</b><a href="index.html">All modules</a><a href="home.html">Home and getting around</a><a href="new-sale.html">New sale</a><a href="invoices-returns.html">Invoices and returns</a><a href="checkout-payments.html">Checkout and payments</a><a href="prescriptions.html">Prescriptions</a><a href="customers.html">Customers and patients</a><a href="find-product.html">Find a product</a><a href="stock.html">Stock</a><a href="expiry-recalls.html">Expiry and recalls</a><a href="stock-control.html">Stock control</a><a href="warehouses.html">Warehouses</a><a href="purchasing.html">Purchasing</a><a href="requisitions.html">Requisitions</a><a href="goods-receiving.html">Goods receiving</a><a href="supplier-invoices.html">Supplier invoices</a><a href="replenishment.html">Replenishment</a><a href="suppliers.html">Suppliers</a><a href="supplier-terms.html">Supplier terms</a><a href="pricing.html">Prices and offers</a><a href="catalogue.html">Catalogue</a><a href="categories.html">Categories</a><a href="document-review.html">Document review</a><a href="reports.html">Reports</a><a href="operations.html">Operations</a><a href="users.html" aria-current="page">Users</a><a href="roles.html">Roles</a><a href="audit-trail.html">Audit trail</a><a href="security.html">Security and compliance</a><a href="monitoring.html">Monitoring</a><a href="mvp-pilot.html">MVP and pilot</a><a href="pilot-readiness.html">Pilot readiness</a></nav><main><article>
+<h1 id="users">Users</h1>
+<p><strong>Menu:</strong> Administration → Users</p>
+<p>Users is where you create logins for your staff, give them roles, and suspend or end their access.</p>
+<blockquote><p>The pictures in this guide use sample data. What you can do depends on your role; see <a href="#who-can-do-what">Who can do what</a>.</p></blockquote>
+<p><strong>Give each person their own login. Never share one, because everything done with it is recorded against that name.</strong></p>
+<h2 id="contents">Contents</h2>
+<ol><li><a href="#1-the-list-of-users">The list of users</a></li><li><a href="#2-add-a-user">Add a user</a></li><li><a href="#3-change-roles">Change roles</a></li><li><a href="#4-recovery-email">Recovery email</a></li><li><a href="#5-forgotten-password-or-lost-phone">Forgotten password or lost phone</a></li><li><a href="#6-suspend-or-end-access">Suspend or end access</a></li></ol>
+<h2 id="1-the-list-of-users">1. The list of users</h2>
+<p><a class="shot" href="images/users/01-list.png"><img src="images/users/01-list.png" alt="The list of users" loading="lazy"></a></p>
+<p>Each line shows the person, their status, their roles and the buttons to manage them.</p>
+<div class="table"><table><thead><tr><th>Status</th><th>Meaning</th></tr></thead><tbody><tr><td><strong>Active</strong></td><td>Can sign in</td></tr><tr><td><strong>Suspended</strong></td><td>Cannot sign in until re-activated</td></tr><tr><td><strong>Ended</strong></td><td>Access is over for good</td></tr></tbody></table></div>
+<p>There are no buttons on your own line. Change your own details in <a href="home.html#5-your-profile">My profile</a>.</p>
+<h2 id="2-add-a-user">2. Add a user</h2>
+<p><a class="shot" href="images/users/02-add.png"><img src="images/users/02-add.png" alt="Add a user" loading="lazy"></a></p>
+<ol><li>Type the <strong>Login</strong>, for example their email address.</li><li>Add their <strong>Email for password recovery</strong>, if they have one. Without it, only an administrator can reset their password.</li><li>Fill in <strong>Full name</strong> and <strong>Job title</strong> if you wish. Check them now: you cannot change them here later, though the person can in their profile.</li><li>Tick their <strong>Roles</strong>. Give only what the job needs.</li><li>Press <strong>Create user</strong>.</li></ol>
+<p>A temporary password appears at the top of the screen.</p>
+<p><a class="shot" href="images/users/03-created.png"><img src="images/users/03-created.png" alt="The temporary password" loading="lazy"></a></p>
+<p><strong>It is shown only once.</strong> Give it to the person privately, then press <strong>I have noted it</strong>. They must choose their own password at first sign-in. If you lose it, use <strong>Reset password</strong>.</p>
+<p>After creating a user, the empty login box may be outlined in red. Nothing is wrong.</p>
+<p>If you see <strong>This login is not available</strong>, choose another login.</p>
+<h2 id="3-change-roles">3. Change roles</h2>
+<p>Press <strong>Edit roles</strong>, tick or untick, then press <strong>Save roles</strong>.</p>
+<p><a class="shot" href="images/users/04-roles.png"><img src="images/users/04-roles.png" alt="Change roles" loading="lazy"></a></p>
+<ul><li>You can give or remove only roles whose permissions you hold yourself.</li><li>The number beside each role is how many permissions it has.</li><li>Roles ticked here apply to <strong>every branch</strong>. This screen cannot give a role for one branch only, and the list does not show which branch a role is limited to.</li><li>Roles are created by the platform administrator, not here.</li></ul>
+<h2 id="4-recovery-email">4. Recovery email</h2>
+<p>Press <strong>Email</strong>, type the address and press <strong>Save email</strong>. Password reset links go there. Leave it empty and save to remove it.</p>
+<p><a class="shot" href="images/users/05-email.png"><img src="images/users/05-email.png" alt="Recovery email" loading="lazy"></a></p>
+<h2 id="5-forgotten-password-or-lost-phone">5. Forgotten password or lost phone</h2>
+<p><strong>Forgotten password, or locked after too many wrong tries:</strong> press <strong>Reset password</strong> and confirm. The person is signed out everywhere and you get a new temporary password to give them.</p>
+<p><a class="shot" href="images/users/06-reset.png"><img src="images/users/06-reset.png" alt="Confirm a password reset" loading="lazy"></a></p>
+<p><strong>Lost or new phone:</strong> press <strong>Reset MFA</strong> and confirm. Two-step verification is removed, and they set it up again at their next sign-in. No message appears when it is done.</p>
+<p><a class="shot" href="images/users/08-mfa.png"><img src="images/users/08-mfa.png" alt="Remove two-step verification" loading="lazy"></a></p>
+<p>Before you do either, make sure the request really comes from that person.</p>
+<h2 id="6-suspend-or-end-access">6. Suspend or end access</h2>
+<p><strong>Suspend</strong> is for a break, such as long leave. It takes effect at once, <strong>without asking you to confirm</strong>, and signs the person out. Press <strong>Re-activate</strong> to let them back in.</p>
+<p><a class="shot" href="images/users/07-suspended.png"><img src="images/users/07-suspended.png" alt="A suspended user" loading="lazy"></a></p>
+<p><strong>End access</strong> is for someone who has left. It cannot be undone from this screen, and their login cannot be used again.</p>
+<p><a class="shot" href="images/users/09-end.png"><img src="images/users/09-end.png" alt="Confirm ending access" loading="lazy"></a></p>
+<h2 id="using-a-phone">Using a phone</h2>
+<p>Each user is shown as a card, with the buttons below.</p>
+<img src="images/users/10-phone.png" alt="Users on a phone" width="300">
+<h2 id="who-can-do-what">Who can do what</h2>
+<div class="table"><table><thead><tr><th>To do this</th><th>You need permission to</th></tr></thead><tbody><tr><td>See the list</td><td>View users and view roles</td></tr><tr><td>Add and manage users</td><td>Manage users</td></tr></tbody></table></div>
+<p>An administrator of one branch sees only the people with access at that branch. They can reset passwords, reset two-step verification, change recovery emails, suspend and end access for people whose roles are all at their branch and no higher than their own. A person with no role belongs to no branch, so only a central administrator can manage them. They cannot give roles from this screen, because it gives roles for every branch. Ask a central administrator.</p>
+</article></main></body></html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Suppliers · PharmaAI guide</title><link rel="stylesheet" href="style.css"></head>
+<body><nav class="side" aria-label="Guides"><img src="logo.png" alt=""><b>HariShankara PharmaAI<br>User guide</b><a href="index.html">All modules</a><a href="home.html">Home and getting around</a><a href="new-sale.html">New sale</a><a href="invoices-returns.html">Invoices and returns</a><a href="checkout-payments.html">Checkout and payments</a><a href="prescriptions.html">Prescriptions</a><a href="customers.html">Customers and patients</a><a href="find-product.html">Find a product</a><a href="stock.html">Stock</a><a href="expiry-recalls.html">Expiry and recalls</a><a href="stock-control.html">Stock control</a><a href="warehouses.html">Warehouses</a><a href="purchasing.html">Purchasing</a><a href="requisitions.html">Requisitions</a><a href="goods-receiving.html">Goods receiving</a><a href="supplier-invoices.html">Supplier invoices</a><a href="replenishment.html">Replenishment</a><a href="suppliers.html" aria-current="page">Suppliers</a><a href="supplier-terms.html">Supplier terms</a><a href="pricing.html">Prices and offers</a><a href="catalogue.html">Catalogue</a><a href="categories.html">Categories</a><a href="document-review.html">Document review</a><a href="reports.html">Reports</a><a href="operations.html">Operations</a><a href="users.html">Users</a><a href="roles.html">Roles</a><a href="audit-trail.html">Audit trail</a><a href="security.html">Security and compliance</a><a href="monitoring.html">Monitoring</a><a href="mvp-pilot.html">MVP and pilot</a><a href="pilot-readiness.html">Pilot readiness</a></nav><main><article>
+<h1 id="suppliers">Suppliers</h1>
+<p><strong>Menu:</strong> Suppliers and pricing → Suppliers</p>
+<p>Suppliers is where you record who the pharmacy buys from, check their documents, approve them, and note what each one calls and charges for a product.</p>
+<blockquote><p>The pictures in this guide use sample data. The buttons you see depend on your role; see <a href="#who-can-do-what">Who can do what</a>.</p></blockquote>
+<p><strong>A supplier must be approved, with every required document checked and in date, before a new order can go to it.</strong> Blocking a supplier does not change its open orders or history.</p>
+<div class="table"><table><thead><tr><th>Tab</th><th>What it is for</th></tr></thead><tbody><tr><td>Suppliers</td><td>Find, register, review and manage suppliers</td></tr><tr><td>Categories and documents</td><td>Say which documents each kind of supplier must show</td></tr><tr><td>Supplier products</td><td>Record each supplier's codes, prices and minimum orders</td></tr><tr><td>Documents expiring</td><td>See licences and other documents that are running out</td></tr></tbody></table></div>
+<div class="table"><table><thead><tr><th>Status</th><th>Meaning</th></tr></thead><tbody><tr><td>Draft</td><td>Registered but not yet sent for review</td></tr><tr><td>Submitted for review, Under review</td><td>Waiting for a reviewer</td></tr><tr><td>Approved</td><td>May be used, if its documents are in order</td></tr><tr><td>Rejected</td><td>Turned down. It can be corrected and submitted again</td></tr><tr><td>Suspended</td><td>Blocked for new orders for now</td></tr><tr><td>Inactive</td><td>No longer used</td></tr></tbody></table></div>
+<p><a class="shot" href="images/suppliers/01-list.png"><img src="images/suppliers/01-list.png" alt="The list of suppliers" loading="lazy"></a></p>
+<h2 id="contents">Contents</h2>
+<ul><li><a href="#1-set-up-categories-and-required-documents">1. Set up categories and required documents</a></li><li><a href="#2-register-a-supplier">2. Register a supplier</a></li><li><a href="#3-add-and-check-documents">3. Add and check documents</a></li><li><a href="#4-submit-and-approve">4. Submit and approve</a></li><li><a href="#5-contacts-addresses-and-branches">5. Contacts, addresses and branches</a></li><li><a href="#6-suspend-reactivate-or-make-inactive">6. Suspend, reactivate or make inactive</a></li><li><a href="#7-allow-an-urgent-purchase">7. Allow an urgent purchase</a></li><li><a href="#8-duplicate-records">8. Duplicate records</a></li><li><a href="#9-supplier-products">9. Supplier products</a></li><li><a href="#10-documents-expiring">10. Documents expiring</a></li><li><a href="#using-a-phone">Using a phone</a></li><li><a href="#who-can-do-what">Who can do what</a></li></ul>
+<h2 id="1-set-up-categories-and-required-documents">1. Set up categories and required documents</h2>
+<p>Do this first. Once any category exists, a supplier needs one before it can be submitted.</p>
+<ol><li>Open <strong>Categories and documents</strong>.</li><li>Under <strong>New category</strong>, enter a name and press <strong>Add category</strong>.</li><li>Press <strong>Add a required document to …</strong>.</li><li>Enter a <strong>Document type</strong> (a short key such as <code>DRUG_LICENCE</code>) and the <strong>Name shown</strong>.</li><li>Tick <strong>Must be present</strong>, <strong>Has a number</strong> and <strong>Has an expiry date</strong> as they apply.</li><li>Press <strong>Save required document</strong>.</li></ol>
+<p><strong>Check the three tick boxes every time.</strong> They keep what you chose for the previous document.</p>
+<p><a class="shot" href="images/suppliers/03-required-document.png"><img src="images/suppliers/03-required-document.png" alt="Adding a required document" loading="lazy"></a></p>
+<p><a class="shot" href="images/suppliers/02-categories.png"><img src="images/suppliers/02-categories.png" alt="A category and its documents" loading="lazy"></a></p>
+<h2 id="2-register-a-supplier">2. Register a supplier</h2>
+<ol><li>On the <strong>Suppliers</strong> tab, go to <strong>Register a supplier</strong>.</li><li>Enter the <strong>Name</strong>. Legal name, GSTIN and PAN are optional.</li><li>Choose the <strong>Category</strong>. It decides which documents are needed.</li><li>Say how the registration arrived. If the supplier sent it in, say who.</li><li>Press <strong>Register supplier</strong>.</li></ol>
+<p><a class="shot" href="images/suppliers/04-register.png"><img src="images/suppliers/04-register.png" alt="Registering a supplier" loading="lazy"></a></p>
+<p>The new supplier is a draft. It opens below the form and lists everything that stops it being used.</p>
+<p><a class="shot" href="images/suppliers/05-draft.png"><img src="images/suppliers/05-draft.png" alt="A draft supplier" loading="lazy"></a></p>
+<h3 id="correct-a-suppliers-details">Correct a supplier's details</h3>
+<ol><li>Open the supplier and press <strong>Edit details</strong>.</li><li>Change the name, legal name, GSTIN, PAN or category.</li><li>Press <strong>Save changes</strong>, or <strong>Discard changes</strong> to leave them as they were.</li></ol>
+<p><strong>Changing any of these on an approved or suspended supplier sends it back for review.</strong> No new order can go to it until it is approved again, as standard by someone else.</p>
+<p><strong>Approving an edited suspended supplier ends the suspension.</strong> Before you approve, check why it was suspended under <strong>What has happened</strong>. An urgent exception does not work while the supplier is under review. An inactive supplier cannot be edited.</p>
+<p><a class="shot" href="images/suppliers/20-edit.png"><img src="images/suppliers/20-edit.png" alt="Editing a supplier's details" loading="lazy"></a></p>
+<h2 id="3-add-and-check-documents">3. Add and check documents</h2>
+<ol><li>Press <strong>Open</strong> beside the supplier.</li><li>Under <strong>Add or replace a document</strong>, choose the <strong>Document type</strong> and enter the number, issuer and dates.</li><li>Say where it came from and where the copy is kept, then press <strong>Save document</strong>.</li></ol>
+<p>The screen records details only; it does not upload the file.</p>
+<p><a class="shot" href="images/suppliers/06-add-document.png"><img src="images/suppliers/06-add-document.png" alt="Adding a document" loading="lazy"></a></p>
+<p>A saved document does not count until someone checks it.</p>
+<ol><li>Press <strong>Record a check</strong> on its line.</li><li>Choose <strong>Valid</strong>, <strong>Not valid</strong> or <strong>Disputed</strong>.</li><li>Write what you checked and where.</li><li>Press <strong>Save the check</strong>.</li></ol>
+<p><a class="shot" href="images/suppliers/07-check.png"><img src="images/suppliers/07-check.png" alt="Recording a check" loading="lazy"></a></p>
+<p>To renew a document, add it again with the same type. The old version is kept and the new one must be checked.</p>
+<p><a class="shot" href="images/suppliers/08-documents.png"><img src="images/suppliers/08-documents.png" alt="Documents that have been checked" loading="lazy"></a></p>
+<h2 id="4-submit-and-approve">4. Submit and approve</h2>
+<ol><li>Press <strong>Submit for review</strong>.</li><li>A reviewer opens the supplier. They may press <strong>Start the review</strong>, then <strong>Approve</strong>, or enter a reason and press <strong>Reject</strong>.</li></ol>
+<p>As standard, <strong>you cannot approve a supplier that you submitted, or one whose name, legal name, GSTIN, PAN or category you changed since it was last approved</strong>. Someone else must. Approval is also refused while a required document is missing, unchecked or expired, or while a strong duplicate has not been decided.</p>
+<p><a class="shot" href="images/suppliers/09-review.png"><img src="images/suppliers/09-review.png" alt="Waiting for review" loading="lazy"></a></p>
+<p>When it is approved and in order, <strong>May it be used for a new order?</strong> says <strong>Yes</strong>.</p>
+<p><a class="shot" href="images/suppliers/10-approved.png"><img src="images/suppliers/10-approved.png" alt="An approved supplier" loading="lazy"></a></p>
+<h2 id="5-contacts-addresses-and-branches">5. Contacts, addresses and branches</h2>
+<p>Open the supplier and scroll down.</p>
+<ul><li><strong>Contacts:</strong> choose what the contact is used for, enter a name and a phone or email, and press <strong>Add contact</strong>.</li><li><strong>Addresses:</strong> choose the kind, enter the address and town, and press <strong>Add address</strong>.</li><li><strong>Branches it serves:</strong> press <strong>change</strong> beside a branch. This matters only if your pharmacy requires it.</li></ul>
+<p><a class="shot" href="images/suppliers/11-contacts.png"><img src="images/suppliers/11-contacts.png" alt="Contacts, addresses and branches" loading="lazy"></a></p>
+<h2 id="6-suspend-reactivate-or-make-inactive">6. Suspend, reactivate or make inactive</h2>
+<ol><li>Open the supplier.</li><li>Enter a <strong>Reason</strong>.</li><li>Press <strong>Suspend</strong>, <strong>Reactivate</strong>, <strong>Make inactive</strong> or <strong>Reopen for review</strong>.</li></ol>
+<p>A supplier cannot be reactivated while its documents are not in order.</p>
+<p><a class="shot" href="images/suppliers/12-suspended.png"><img src="images/suppliers/12-suspended.png" alt="A suspended supplier" loading="lazy"></a></p>
+<p>Everything done to a supplier is listed under <strong>What has happened</strong>, with the reasons.</p>
+<p><a class="shot" href="images/suppliers/14-history.png"><img src="images/suppliers/14-history.png" alt="The history of a supplier" loading="lazy"></a></p>
+<h2 id="7-allow-an-urgent-purchase">7. Allow an urgent purchase</h2>
+<p>This works only if your pharmacy has allowed urgent purchases from blocked suppliers, and only for a supplier that was approved at some time.</p>
+<ol><li>Open the supplier and go to <strong>Urgent exceptions</strong>.</li><li>Say why the purchase cannot wait and choose the last day (at most 90 days ahead).</li><li>Press <strong>Allow for now</strong>.</li></ol>
+<p>To stop it early, enter a reason in the <strong>Reason</strong> box under <strong>Next step</strong>, then press <strong>end now</strong>.</p>
+<p><a class="shot" href="images/suppliers/13-exception.png"><img src="images/suppliers/13-exception.png" alt="An urgent exception" loading="lazy"></a></p>
+<h2 id="8-duplicate-records">8. Duplicate records</h2>
+<p>If a new supplier looks like an existing one, the screen lists it under <strong>May be the same business as</strong>. A matching GSTIN, PAN or licence is a strong match.</p>
+<ol><li>Enter a reason in the <strong>Reason</strong> box.</li><li>Press <strong>Different business</strong>, or <strong>Same business: retire this record</strong>.</li></ol>
+<p>Retiring moves nothing. Orders and history stay with the retired record.</p>
+<p><a class="shot" href="images/suppliers/15-duplicate.png"><img src="images/suppliers/15-duplicate.png" alt="A possible duplicate" loading="lazy"></a></p>
+<h2 id="9-supplier-products">9. Supplier products</h2>
+<p>As standard, <strong>an order can be approved only when each line has a confirmed supplier product.</strong> Your pharmacy may have turned this rule off.</p>
+<ol><li>Open <strong>Supplier products</strong> and choose the supplier.</li><li>Find the product and choose the pharmacy's own <strong>Pack</strong>.</li><li>Enter what you know: the supplier's code, description, pack wording, barcode, price per pack, minimum order and order multiple.</li><li>Press <strong>Save</strong>.</li></ol>
+<p><a class="shot" href="images/suppliers/16-add-product.png"><img src="images/suppliers/16-add-product.png" alt="Adding a supplier product" loading="lazy"></a></p>
+<ol><li>Press <strong>Confirm the pack matches</strong>.</li></ol>
+<p>The pack must already be verified in the Catalogue. If it shows <strong>(not verified)</strong>, confirming is refused. A code or barcode used for another product must also be sorted out first.</p>
+<p><a class="shot" href="images/suppliers/17-products.png"><img src="images/suppliers/17-products.png" alt="Products of a supplier" loading="lazy"></a></p>
+<p>To change a line, press <strong>Edit</strong>, say why, and save. Changing the code, description, pack wording or barcode removes the confirmation.</p>
+<h2 id="10-documents-expiring">10. Documents expiring</h2>
+<p>Open <strong>Documents expiring</strong> and enter the number of days to look ahead. Press a supplier's name to open it and add the renewed document.</p>
+<p><a class="shot" href="images/suppliers/18-expiring.png"><img src="images/suppliers/18-expiring.png" alt="Documents expiring soon" loading="lazy"></a></p>
+<h2 id="using-a-phone">Using a phone</h2>
+<p>The same screen works on a phone.</p>
+<img src="images/suppliers/19-phone.png" alt="Suppliers on a phone" width="300">
+<h2 id="who-can-do-what">Who can do what</h2>
+<div class="table"><table><thead><tr><th>To do this</th><th>You need the permission</th></tr></thead><tbody><tr><td>See suppliers and supplier products</td><td><code>purchasing.read</code></td></tr><tr><td>Register, edit, submit, and add documents, contacts, addresses and branches</td><td><code>purchasing.supplier.manage</code></td></tr><tr><td>Set up categories and required documents</td><td><code>suppliers.configure</code></td></tr><tr><td>See documents</td><td><code>suppliers.document.view</code></td></tr><tr><td>Record a check of a document</td><td><code>suppliers.document.verify</code> and <code>suppliers.document.view</code></td></tr><tr><td>Approve or reject</td><td><code>suppliers.review</code></td></tr><tr><td>Suspend, reactivate, make inactive or reopen</td><td><code>suppliers.suspend</code></td></tr><tr><td>Allow or end an urgent exception</td><td><code>suppliers.exception</code></td></tr><tr><td>Decide about duplicates</td><td><code>suppliers.duplicate.resolve</code></td></tr><tr><td>Add or change supplier products</td><td><code>suppliers.mapping.manage</code></td></tr><tr><td>Confirm a pack matches</td><td><code>suppliers.mapping.verify</code></td></tr></tbody></table></div>
+</article></main></body></html>

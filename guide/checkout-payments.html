@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Checkout and payments · PharmaAI guide</title><link rel="stylesheet" href="style.css"></head>
+<body><nav class="side" aria-label="Guides"><img src="logo.png" alt=""><b>HariShankara PharmaAI<br>User guide</b><a href="index.html">All modules</a><a href="home.html">Home and getting around</a><a href="new-sale.html">New sale</a><a href="invoices-returns.html">Invoices and returns</a><a href="checkout-payments.html" aria-current="page">Checkout and payments</a><a href="prescriptions.html">Prescriptions</a><a href="customers.html">Customers and patients</a><a href="find-product.html">Find a product</a><a href="stock.html">Stock</a><a href="expiry-recalls.html">Expiry and recalls</a><a href="stock-control.html">Stock control</a><a href="warehouses.html">Warehouses</a><a href="purchasing.html">Purchasing</a><a href="requisitions.html">Requisitions</a><a href="goods-receiving.html">Goods receiving</a><a href="supplier-invoices.html">Supplier invoices</a><a href="replenishment.html">Replenishment</a><a href="suppliers.html">Suppliers</a><a href="supplier-terms.html">Supplier terms</a><a href="pricing.html">Prices and offers</a><a href="catalogue.html">Catalogue</a><a href="categories.html">Categories</a><a href="document-review.html">Document review</a><a href="reports.html">Reports</a><a href="operations.html">Operations</a><a href="users.html">Users</a><a href="roles.html">Roles</a><a href="audit-trail.html">Audit trail</a><a href="security.html">Security and compliance</a><a href="monitoring.html">Monitoring</a><a href="mvp-pilot.html">MVP and pilot</a><a href="pilot-readiness.html">Pilot readiness</a></nav><main><article>
+<h1 id="checkout-and-payments">Checkout and payments</h1>
+<p><strong>Menu:</strong> Counter → Checkout and payments</p>
+<p>Take orders that are paid before the invoice is issued (online, staff-created or counter), verify the money, issue the invoice, hand the medicines over and check what the bank or gateway settled.</p>
+<blockquote><p>The pictures in this guide use sample data. What you can do depends on your role; see <a href="#who-can-do-what">Who can do what</a>.</p></blockquote>
+<p><strong>A payment counts only when it is confirmed.</strong> A customer saying they have paid is not enough: check your bank statement or payment app before you confirm it. For an ordinary sale at the counter, use <a href="new-sale.html">New sale</a>.</p>
+<p><a class="shot" href="images/checkout/01-orders.png"><img src="images/checkout/01-orders.png" alt="The list of orders" loading="lazy"></a></p>
+<p>The <strong>Payments</strong> column shows the confirmed amount in rupees (without the ₹ sign) and the number of payments still waiting.</p>
+<h2 id="contents">Contents</h2>
+<ul><li><a href="#1-place-an-order">1. Place an order</a></li><li><a href="#2-record-a-payment">2. Record a payment</a></li><li><a href="#3-verify-the-payment">3. Verify the payment</a></li><li><a href="#4-check-out-and-hand-over">4. Check out and hand over</a></li><li><a href="#5-cancel-an-order">5. Cancel an order</a></li><li><a href="#6-reconcile-with-the-bank-or-gateway">6. Reconcile with the bank or gateway</a></li><li><a href="#7-payment-methods-and-checkout-validations">7. Payment methods and checkout validations</a></li><li><a href="#using-a-phone">Using a phone</a></li><li><a href="#who-can-do-what">Who can do what</a></li></ul>
+<h2 id="1-place-an-order">1. Place an order</h2>
+<p>Open <strong>Place an order</strong> below the list.</p>
+<ol><li>Choose the <strong>Channel</strong>: Online, Assisted (staff-created) or Counter. It starts on <strong>Online</strong>, and it decides which payment rules apply.</li><li>Choose the <strong>Branch</strong>.</li><li>Type a medicine under <strong>Find a medicine</strong>, press <strong>Search</strong>, then press <strong>Add</strong> with the pack you want.</li><li>Set <strong>Packs</strong>. Leave <strong>Price per pack</strong> empty to use the pharmacy's price, or type one if none is set up.</li><li>Choose the <strong>customer</strong> and <strong>patient</strong> if needed. Both are optional unless a checkout validation requires them. Search and press the name. After you choose a customer, the patients they may buy for are offered under <strong>Patient this is for</strong>.</li><li>Press <strong>Place order</strong>.</li></ol>
+<p><a class="shot" href="images/checkout/02-place.png"><img src="images/checkout/02-place.png" alt="Placing an order" loading="lazy"></a></p>
+<p>Press <strong>Remove customer</strong> or <strong>Remove patient</strong> to take a choice back. A medicine line cannot be removed once added; reload the page to start again. The order form has no place to choose a prescription.</p>
+<p>The order then opens below the list. To open it again later, press <strong>Open</strong>.</p>
+<p><a class="shot" href="images/checkout/03-order.png"><img src="images/checkout/03-order.png" alt="A new order" loading="lazy"></a></p>
+<p>The labels at the top show the order, payment, invoice and handover separately.</p>
+<h2 id="2-record-a-payment">2. Record a payment</h2>
+<ol><li>Open <strong>Record a payment</strong>.</li><li>Choose the <strong>Method</strong>: CASH, UPI, CARD or OTHER.</li><li>Enter the <strong>Amount</strong>. It is not filled in for you; use the amount shown as <strong>Due</strong>.</li><li>Enter the <strong>Reference</strong> (the receipt or transaction number).</li><li>Press <strong>Record payment</strong>.</li></ol>
+<p><a class="shot" href="images/checkout/04-record.png"><img src="images/checkout/04-record.png" alt="Recording a payment" loading="lazy"></a></p>
+<p>As standard:</p>
+<div class="table"><table><thead><tr><th>Channel</th><th>Cash</th><th>UPI, card, other</th></tr></thead><tbody><tr><td>Counter</td><td>Counts at once</td><td>Counts at once</td></tr><tr><td>Online and Assisted</td><td>Not accepted</td><td>Needs a reference, then has to be verified</td></tr></tbody></table></div>
+<p>The same method and reference cannot be recorded twice, and payments cannot add up to more than the amount due.</p>
+<p><strong>Pay online (Razorpay)</strong> works only if online payment has been set up. If it has not, you see &quot;Something went wrong&quot;.</p>
+<h2 id="3-verify-the-payment">3. Verify the payment</h2>
+<p>A payment that needs checking shows <strong>pending, not yet verified</strong>. As standard, <strong>someone other than the person who recorded it</strong> must verify it.</p>
+<p><a class="shot" href="images/checkout/05-pending.png"><img src="images/checkout/05-pending.png" alt="A payment waiting to be verified" loading="lazy"></a></p>
+<p>Enter <strong>Why (and what you checked)</strong>, add <strong>Evidence</strong> if you have it, and press one of these:</p>
+<div class="table"><table><thead><tr><th>Button</th><th>Use it when</th></tr></thead><tbody><tr><td>Confirm it was received</td><td>You can see the money</td></tr><tr><td>It failed</td><td>The money did not arrive</td></tr><tr><td>Hold for review</td><td>You cannot tell yet</td></tr></tbody></table></div>
+<p><strong>Confirmed and failed are final</strong>, so check before you press.</p>
+<p><a class="shot" href="images/checkout/06-paid.png"><img src="images/checkout/06-paid.png" alt="The payment is confirmed" loading="lazy"></a></p>
+<p>A payment held for review can still be confirmed or marked failed later.</p>
+<p><a class="shot" href="images/checkout/08-review.png"><img src="images/checkout/08-review.png" alt="A payment under review" loading="lazy"></a></p>
+<h2 id="4-check-out-and-hand-over">4. Check out and hand over</h2>
+<ol><li>When the confirmed payments add up to the amount due, press <strong>Check out: issue the invoice</strong>. The stock is taken now, not when the order was placed.</li><li>Press <strong>Mark ready</strong> when the medicines are packed. This step is optional.</li><li>Press <strong>Hand over</strong> when the customer has them.</li></ol>
+<p><a class="shot" href="images/checkout/07-invoiced.png"><img src="images/checkout/07-invoiced.png" alt="An invoiced order with its history" loading="lazy"></a></p>
+<p>Check out is refused while any payment is pending or under review, or if the confirmed money is less than the amount due. The usual stock, price, prescription and safety checks also apply.</p>
+<p>The invoice then appears under <a href="invoices-returns.html">Invoices and returns</a>.</p>
+<h2 id="5-cancel-an-order">5. Cancel an order</h2>
+<p>Only an order that has not been invoiced can be cancelled. Enter <strong>Why cancel</strong> and press <strong>Cancel the order</strong>.</p>
+<p><strong>If it was paid in cash</strong>, the cash has to go back to the customer:</p>
+<ol><li>Whoever manages orders, a cashier included, opens the order. No refund permission is needed.</li><li>Hand the cash to the customer.</li><li>Tick <strong>I have given ₹… back to the customer in cash</strong>, then press <strong>Cancel the order</strong>.</li></ol>
+<p><a class="shot" href="images/checkout/15-cancel-cash.png"><img src="images/checkout/15-cancel-cash.png" alt="A cash order ready to cancel" loading="lazy"></a></p>
+<p>The order then shows <strong>Payment: returned to the customer</strong>. The original payment stays on record as received, and the cancellation records that it was returned. There is nothing to enter in the cashbook. If the money was taken on an earlier shift that is already closed, today's count will be short by that amount, so write that in the explanation.</p>
+<p><strong>Other payments</strong> (UPI, card, other) block cancelling. Mark each unverified one <strong>It failed</strong> first. <strong>If the money really was received, do not mark it failed.</strong> Refunding it before an invoice is not built yet; speak to your manager.</p>
+<h2 id="6-reconcile-with-the-bank-or-gateway">6. Reconcile with the bank or gateway</h2>
+<p>Open the <strong>Reconciliation</strong> tab.</p>
+<p><strong>Enter a settlement:</strong> open <strong>Enter what the bank or gateway settled</strong>, choose the <strong>Method</strong>, type the <strong>Settlement reference</strong> and <strong>Settlement date</strong>, then type one line for each payment or refund:</p>
+<p>``<code> PAYMENT, UPI-48213377, 80, 1.20 PAYMENT, UPI-55555555, 150 </code>``</p>
+<p>The parts are: PAYMENT or REFUND, reference, amount, and fee (optional). Do not put commas inside an amount. Any first word other than REFUND is read as PAYMENT, so check the spelling. Press <strong>Save settlement</strong>.</p>
+<p><a class="shot" href="images/checkout/09-settlement.png"><img src="images/checkout/09-settlement.png" alt="Entering a settlement" loading="lazy"></a></p>
+<p><strong>Read the result:</strong> a line that agrees with your records shows <strong>matched</strong>. Anything else stays open with the reason.</p>
+<p><a class="shot" href="images/checkout/10-reconciliation.png"><img src="images/checkout/10-reconciliation.png" alt="The reconciliation" loading="lazy"></a></p>
+<p>To close a difference, enter <strong>Why</strong> and press <strong>Accept the difference</strong>. This does not change the invoice or the payment, so find out what happened first.</p>
+<p><strong>Paid electronically, not yet settled</strong> lists money still to arrive from the bank. If it will never be settled, enter <strong>Why</strong> and press <strong>Not expected to settle</strong>.</p>
+<h2 id="7-payment-methods-and-checkout-validations">7. Payment methods and checkout validations</h2>
+<p>Open the <strong>Methods and rules</strong> tab.</p>
+<p><strong>Payment methods:</strong> the table shows, for each method and channel, whether it is accepted, needs a reference and needs verification. To change one, press <strong>Change</strong>, tick the boxes, say why and press <strong>Save</strong>.</p>
+<p><a class="shot" href="images/checkout/11-methods.png"><img src="images/checkout/11-methods.png" alt="Payment methods by channel" loading="lazy"></a></p>
+<p><a class="shot" href="images/checkout/12-change.png"><img src="images/checkout/12-change.png" alt="Changing a method" loading="lazy"></a></p>
+<p><strong>Checkout validations</strong> are your pharmacy's extra rules for every medicine. Open <strong>Add a validation for every medicine</strong>, choose what it requires and the channel, say why and press <strong>Add</strong>. <strong>Retire</strong> switches one off.</p>
+<div class="table"><table><thead><tr><th>What it requires</th><th>Effect</th></tr></thead><tbody><tr><td>At most a number of packs at once</td><td>Limits the packs on each line</td></tr><tr><td>A registered customer</td><td>The sale must have a registered customer</td></tr><tr><td>A named patient</td><td>The sale must name a patient</td></tr><tr><td>Not sold on a channel</td><td>Stops sales on that channel</td></tr></tbody></table></div>
+<p>With <strong>A registered customer</strong> or <strong>A named patient</strong>, choose them on the order form, or the order is refused. There is no button on this screen to override a validation.</p>
+<p><a class="shot" href="images/checkout/13-validations.png"><img src="images/checkout/13-validations.png" alt="Checkout validations" loading="lazy"></a></p>
+<p>Stock, price, discount, prescription, pharmacist verification and safety checks always apply and cannot be switched off here.</p>
+<h2 id="using-a-phone">Using a phone</h2>
+<p>The same screen works on a phone. Swipe the orders table sideways to reach <strong>Open</strong>.</p>
+<img src="images/checkout/14-phone.png" alt="Checkout and payments on a phone" width="300">
+<h2 id="who-can-do-what">Who can do what</h2>
+<div class="table"><table><thead><tr><th>To do this</th><th>You need the permission</th></tr></thead><tbody><tr><td>See, place, cancel, check out and hand over orders</td><td><code>checkout.order.manage</code></td></tr><tr><td>Choose a registered customer on an order</td><td><code>customers.read</code></td></tr><tr><td>Search for a patient on an order</td><td><code>patients.read</code></td></tr><tr><td>Record a payment</td><td><code>payments.collect</code></td></tr><tr><td>Confirm, fail or hold a payment</td><td><code>payments.resolve</code></td></tr><tr><td>Change payment methods and validations</td><td><code>checkout.rules.manage</code></td></tr><tr><td>See the reconciliation</td><td><code>reconciliation.read</code></td></tr><tr><td>Enter a settlement</td><td><code>reconciliation.record</code></td></tr><tr><td>Accept a difference</td><td><code>reconciliation.resolve</code></td></tr></tbody></table></div>
+</article></main></body></html>

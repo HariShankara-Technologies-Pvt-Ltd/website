@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Replenishment · PharmaAI guide</title><link rel="stylesheet" href="style.css"></head>
+<body><nav class="side" aria-label="Guides"><img src="logo.png" alt=""><b>HariShankara PharmaAI<br>User guide</b><a href="index.html">All modules</a><a href="home.html">Home and getting around</a><a href="new-sale.html">New sale</a><a href="invoices-returns.html">Invoices and returns</a><a href="checkout-payments.html">Checkout and payments</a><a href="prescriptions.html">Prescriptions</a><a href="customers.html">Customers and patients</a><a href="find-product.html">Find a product</a><a href="stock.html">Stock</a><a href="expiry-recalls.html">Expiry and recalls</a><a href="stock-control.html">Stock control</a><a href="warehouses.html">Warehouses</a><a href="purchasing.html">Purchasing</a><a href="requisitions.html">Requisitions</a><a href="goods-receiving.html">Goods receiving</a><a href="supplier-invoices.html">Supplier invoices</a><a href="replenishment.html" aria-current="page">Replenishment</a><a href="suppliers.html">Suppliers</a><a href="supplier-terms.html">Supplier terms</a><a href="pricing.html">Prices and offers</a><a href="catalogue.html">Catalogue</a><a href="categories.html">Categories</a><a href="document-review.html">Document review</a><a href="reports.html">Reports</a><a href="operations.html">Operations</a><a href="users.html">Users</a><a href="roles.html">Roles</a><a href="audit-trail.html">Audit trail</a><a href="security.html">Security and compliance</a><a href="monitoring.html">Monitoring</a><a href="mvp-pilot.html">MVP and pilot</a><a href="pilot-readiness.html">Pilot readiness</a></nav><main><article>
+<h1 id="replenishment">Replenishment</h1>
+<p><strong>Menu:</strong> Purchasing → Replenishment</p>
+<p>Replenishment works out what a branch should buy, or move from another branch, and shows why. You approve or reject each line. An approved purchase can then be turned into a requisition or a draft order.</p>
+<blockquote><p>The pictures in this guide use sample data. The buttons you see depend on your role; see <a href="#who-can-do-what">Who can do what</a>.</p></blockquote>
+<p><strong>Nothing is ordered and no stock moves until a person does it.</strong> A recommendation is only a suggestion.</p>
+<div class="table"><table><thead><tr><th>Tab</th><th>What it is for</th></tr></thead><tbody><tr><td>Recommendations</td><td>Work out what is needed, decide on each line, and pass purchases on</td></tr><tr><td>Settings</td><td>Say when and how much of each product to keep at a branch</td></tr><tr><td>Suppliers and lead times</td><td>Say who each product is bought from and how long delivery takes</td></tr></tbody></table></div>
+<p>Choose the <strong>Branch</strong> at the top first. Each branch has its own settings and recommendations.</p>
+<p><a class="shot" href="images/replenishment/01-start.png"><img src="images/replenishment/01-start.png" alt="The Replenishment screen" loading="lazy"></a></p>
+<h2 id="contents">Contents</h2>
+<ul><li><a href="#1-set-up-a-product">1. Set up a product</a></li><li><a href="#2-get-a-suggested-safety-stock">2. Get a suggested safety stock</a></li><li><a href="#3-set-lead-times-and-suppliers">3. Set lead times and suppliers</a></li><li><a href="#4-work-out-recommendations">4. Work out recommendations</a></li><li><a href="#5-approve-or-reject">5. Approve or reject</a></li><li><a href="#6-pass-approved-purchases-on">6. Pass approved purchases on</a></li><li><a href="#7-move-stock-from-another-branch">7. Move stock from another branch</a></li><li><a href="#8-ask-for-something-by-hand">8. Ask for something by hand</a></li><li><a href="#using-a-phone">Using a phone</a></li><li><a href="#who-can-do-what">Who can do what</a></li></ul>
+<h2 id="1-set-up-a-product">1. Set up a product</h2>
+<p>A product is only calculated once it has a setting at the branch.</p>
+<ol><li>Open the <strong>Settings</strong> tab.</li><li>Under <strong>Set up a product at this branch</strong>, find the product.</li><li>Choose the <strong>Method</strong>.
+<div class="table"><table><thead><tr><th>Method</th><th>When it asks for stock</th><th>What you enter</th></tr></thead><tbody><tr><td>Min/Max</td><td>Stock has fallen to the minimum</td><td>Minimum level and maximum level</td></tr><tr><td>Reorder point</td><td>Stock has fallen to the reorder point</td><td>Reorder point and maximum level</td></tr><tr><td>Periodic review</td><td>A review is due</td><td>Days between reviews and maximum level</td></tr><tr><td>Manual</td><td>Never. Nothing is calculated</td><td></td></tr></tbody></table></div></li></ol>
+<ol><li>Enter the levels and the <strong>Safety stock</strong>. Levels are in stock units (for example tablets), not packs.</li><li>Under <strong>Demand</strong>, choose the average of past sales (7 to 730 days) or a fixed number of units a day.</li><li>Leave <strong>Status</strong> as Active and press <strong>Save setting</strong>.</li></ol>
+<p><a class="shot" href="images/replenishment/02-setting.png"><img src="images/replenishment/02-setting.png" alt="Setting up a product" loading="lazy"></a></p>
+<p>The settings of the branch are listed underneath. Press <strong>Change</strong> to edit one. A paused setting is not calculated.</p>
+<p><a class="shot" href="images/replenishment/03-settings.png"><img src="images/replenishment/03-settings.png" alt="Settings at a branch" loading="lazy"></a></p>
+<h2 id="2-get-a-suggested-safety-stock">2. Get a suggested safety stock</h2>
+<ol><li>On the <strong>Settings</strong> tab, press <strong>Suggest safety stock</strong> beside the product.</li><li>Enter the number of days of cover you want.</li><li>Press <strong>Calculate</strong>.</li><li>If you agree with the figure, press <strong>Use … as the safety stock</strong>.</li></ol>
+<p>The figure is only a calculation from the average demand. It can include a part of a unit, so check it before you use it.</p>
+<p><a class="shot" href="images/replenishment/04-suggestion.png"><img src="images/replenishment/04-suggestion.png" alt="A suggested safety stock" loading="lazy"></a></p>
+<h2 id="3-set-lead-times-and-suppliers">3. Set lead times and suppliers</h2>
+<p>Open the <strong>Suppliers and lead times</strong> tab.</p>
+<h3 id="default-lead-time">Default lead time</h3>
+<p>Enter how many days each supplier normally takes, then press <strong>Save days</strong>. It is used when a product has no lead time of its own.</p>
+<p><a class="shot" href="images/replenishment/05-lead-time.png"><img src="images/replenishment/05-lead-time.png" alt="Default lead time of a supplier" loading="lazy"></a></p>
+<h3 id="who-a-product-is-bought-from">Who a product is bought from</h3>
+<ol><li>Find the product.</li><li>Choose the <strong>Supplier</strong>, the <strong>Pack ordered</strong> and the <strong>Role</strong> (Preferred or Alternative).</li><li>Enter a lead time for this product if it differs from the supplier's default.</li><li>Say <strong>why</strong> when you set or change the preferred supplier.</li><li>Press <strong>Save</strong>.</li></ol>
+<p>A product has one preferred supplier. To change it, first make the current one an alternative or inactive. The screen keeps a history of who was preferred and why.</p>
+<p><a class="shot" href="images/replenishment/06-suppliers.png"><img src="images/replenishment/06-suppliers.png" alt="Suppliers of a product" loading="lazy"></a></p>
+<p><strong>Set up the supplier before you work out recommendations.</strong> Without one, a purchase line cannot be approved.</p>
+<h2 id="4-work-out-recommendations">4. Work out recommendations</h2>
+<ol><li>Open the <strong>Recommendations</strong> tab.</li><li>Press <strong>Work out recommendations</strong>.</li></ol>
+<p>The calculation uses the branch's active settings, the sales history you chose, the stock that can still be sold, and what is already asked for or on order. Spare stock at other branches is considered before buying. Running it again replaces the earlier calculated lines that are still waiting.</p>
+<p><a class="shot" href="images/replenishment/07-recommendations.png"><img src="images/replenishment/07-recommendations.png" alt="Recommendations waiting for a decision" loading="lazy"></a></p>
+<p>Each line says what to buy or move. Press <strong>Why?</strong> to see the stock, the demand, the levels and the lead time behind it.</p>
+<p><a class="shot" href="images/replenishment/08-why.png"><img src="images/replenishment/08-why.png" alt="The reasons for a recommendation" loading="lazy"></a></p>
+<p>Read the warnings (⚠) before you decide:</p>
+<div class="table"><table><thead><tr><th>Warning is about</th><th>What to do</th></tr></thead><tbody><tr><td>No preferred supplier, or a supplier that is not verified</td><td>Set up or fix the supplier, then work out again</td></tr><tr><td>No lead time</td><td>Enter one under Suppliers and lead times</td></tr><tr><td>No sales, or the first sale was inside the period</td><td>The demand may be too low; use your own judgement</td></tr><tr><td>Stock may expire before it sells</td><td>Consider buying less</td></tr><tr><td>May run out before the order arrives, or below safety stock</td><td>Act soon</td></tr><tr><td>The supplier's pack is not confirmed</td><td>Check the pack size with the supplier</td></tr></tbody></table></div>
+<h2 id="5-approve-or-reject">5. Approve or reject</h2>
+<ol><li>Check the <strong>Supplier</strong> and the <strong>Packs</strong>. You may change them. Only the preferred and alternative suppliers of the product are listed.</li><li>Enter a <strong>Reason for your decision</strong>.</li><li>Press <strong>Approve</strong> or <strong>Reject</strong>.</li></ol>
+<p><a class="shot" href="images/replenishment/09-approve.png"><img src="images/replenishment/09-approve.png" alt="Approving a recommendation" loading="lazy"></a></p>
+<p>Approving does not order anything. To find approved lines, set <strong>Show</strong> to <strong>Approved, not yet ordered</strong>. An approved line can still be rejected until it is passed on.</p>
+<h2 id="6-pass-approved-purchases-on">6. Pass approved purchases on</h2>
+<p>What you make here depends on your pharmacy's buying rule. With the standard setting, purchases need a <strong>requisition</strong> first. The button names the one that applies to you.</p>
+<ol><li>Set <strong>Show</strong> to <strong>Approved, not yet ordered</strong>.</li><li>Tick <strong>Include in a requisition</strong> on the lines you want. They must be for one supplier and one branch.</li><li>Press <strong>Make a requisition from … approved recommendation(s)</strong>.</li></ol>
+<p><a class="shot" href="images/replenishment/10-approved.png"><img src="images/replenishment/10-approved.png" alt="Approved lines ready to pass on" loading="lazy"></a></p>
+<p>The requisition is submitted straight away. Approve it under <a href="requisitions.html">Requisitions</a>, then make the order there.</p>
+<p><a class="shot" href="images/replenishment/11-converted.png"><img src="images/replenishment/11-converted.png" alt="The message after passing lines on" loading="lazy"></a></p>
+<p>If your pharmacy does not require requisitions, the buttons say <strong>draft order</strong> instead. A draft purchase order is made, and you approve it under <a href="purchasing.html">Purchasing</a>.</p>
+<h2 id="7-move-stock-from-another-branch">7. Move stock from another branch</h2>
+<p>When another branch has spare stock, the line says <strong>Move</strong> instead of Buy.</p>
+<p><a class="shot" href="images/replenishment/13-move.png"><img src="images/replenishment/13-move.png" alt="A recommendation to move stock" loading="lazy"></a></p>
+<ol><li>Enter the units to move. You cannot approve more than was suggested.</li><li>Enter a reason and press <strong>Approve</strong>.</li><li>Make the transfer itself in <a href="warehouses.html">Warehouses</a> or <a href="stock-control.html">Stock control</a>. Replenishment does not move stock.</li><li>When the transfer is done, find the line under <strong>Approved, not yet ordered</strong>, enter a reason and press <strong>Close (transfer done)</strong>.</li></ol>
+<p>Do not forget step 4: an approved line that stays open is still counted as stock on its way.</p>
+<h2 id="8-ask-for-something-by-hand">8. Ask for something by hand</h2>
+<p>Use this for an emergency, a new product or a seasonal one.</p>
+<ol><li>Under <strong>Ask for something by hand</strong>, find the product.</li><li>Choose a supplier authorised for it, enter the packs and say why.</li><li>Press <strong>Add recommendation</strong>.</li></ol>
+<p>It still needs approval, the same as a calculated line.</p>
+<p><a class="shot" href="images/replenishment/12-by-hand.png"><img src="images/replenishment/12-by-hand.png" alt="Asking for something by hand" loading="lazy"></a></p>
+<h2 id="using-a-phone">Using a phone</h2>
+<p>The same screen works on a phone.</p>
+<img src="images/replenishment/14-phone.png" alt="Replenishment on a phone" width="300">
+<h2 id="who-can-do-what">Who can do what</h2>
+<div class="table"><table><thead><tr><th>To do this</th><th>You need the permission</th></tr></thead><tbody><tr><td>See settings, suppliers and recommendations</td><td><code>replenishment.read</code></td></tr><tr><td>Set up products and supplier default lead times</td><td><code>replenishment.configure</code></td></tr><tr><td>Choose preferred and alternative suppliers</td><td><code>replenishment.supplier.authorise</code></td></tr><tr><td>Work out recommendations or ask by hand</td><td><code>replenishment.run</code></td></tr><tr><td>Approve, reject or close</td><td><code>replenishment.approve</code></td></tr><tr><td>Pass approved purchases on</td><td><code>replenishment.convert</code> and <code>purchasing.po.create</code>, plus <code>purchasing.requisition.create</code> when a requisition is made</td></tr></tbody></table></div>
+<p>Permissions can be limited to certain branches.</p>
+</article></main></body></html>

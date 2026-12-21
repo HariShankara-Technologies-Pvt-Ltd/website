@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Supplier invoices · PharmaAI guide</title><link rel="stylesheet" href="style.css"></head>
+<body><nav class="side" aria-label="Guides"><img src="logo.png" alt=""><b>HariShankara PharmaAI<br>User guide</b><a href="index.html">All modules</a><a href="home.html">Home and getting around</a><a href="new-sale.html">New sale</a><a href="invoices-returns.html">Invoices and returns</a><a href="checkout-payments.html">Checkout and payments</a><a href="prescriptions.html">Prescriptions</a><a href="customers.html">Customers and patients</a><a href="find-product.html">Find a product</a><a href="stock.html">Stock</a><a href="expiry-recalls.html">Expiry and recalls</a><a href="stock-control.html">Stock control</a><a href="warehouses.html">Warehouses</a><a href="purchasing.html">Purchasing</a><a href="requisitions.html">Requisitions</a><a href="goods-receiving.html">Goods receiving</a><a href="supplier-invoices.html" aria-current="page">Supplier invoices</a><a href="replenishment.html">Replenishment</a><a href="suppliers.html">Suppliers</a><a href="supplier-terms.html">Supplier terms</a><a href="pricing.html">Prices and offers</a><a href="catalogue.html">Catalogue</a><a href="categories.html">Categories</a><a href="document-review.html">Document review</a><a href="reports.html">Reports</a><a href="operations.html">Operations</a><a href="users.html">Users</a><a href="roles.html">Roles</a><a href="audit-trail.html">Audit trail</a><a href="security.html">Security and compliance</a><a href="monitoring.html">Monitoring</a><a href="mvp-pilot.html">MVP and pilot</a><a href="pilot-readiness.html">Pilot readiness</a></nav><main><article>
+<h1 id="supplier-invoices">Supplier invoices</h1>
+<p><strong>Menu:</strong> Purchasing → Supplier invoices</p>
+<p>Use this screen to type in a supplier's invoice and check it against what you ordered and what you actually received.</p>
+<blockquote><p>The pictures in this guide use sample data. The buttons you see depend on your role; see <a href="#who-can-do-what">Who can do what</a>.</p></blockquote>
+<p>The app compares three things: the <strong>order</strong>, the <strong>goods accepted into stock</strong>, and the <strong>invoice</strong>. Any difference holds the invoice until someone deals with it. Nothing is corrected for you.</p>
+<div class="table"><table><thead><tr><th>Status</th><th>Meaning</th></tr></thead><tbody><tr><td><strong>matched</strong></td><td>No differences left; waiting for approval</td></tr><tr><td><strong>held: differences</strong></td><td>Something does not agree</td></tr><tr><td><strong>approved</strong></td><td>Approved</td></tr><tr><td><strong>rejected</strong></td><td>Refused</td></tr></tbody></table></div>
+<p><strong>Approving an invoice does not pay it.</strong> Make the payment as your pharmacy normally does.</p>
+<h2 id="contents">Contents</h2>
+<ol><li><a href="#1-record-an-invoice">Record an invoice</a></li><li><a href="#2-read-the-differences">Read the differences</a></li><li><a href="#3-accept-a-difference">Accept a difference</a></li><li><a href="#4-reject-an-invoice">Reject an invoice</a></li><li><a href="#5-approve-an-invoice">Approve an invoice</a></li><li><a href="#6-find-an-invoice">Find an invoice</a></li><li><a href="#7-use-it-on-a-phone">Use it on a phone</a></li></ol>
+<h2 id="1-record-an-invoice">1. Record an invoice</h2>
+<p><strong>First record the delivery, inspect it and post it</strong> (<a href="goods-receiving.html">Goods receiving</a>). Otherwise the app treats the goods as not received.</p>
+<p><a class="shot" href="images/supplier-invoices/01-invoices.png"><img src="images/supplier-invoices/01-invoices.png" alt="The Supplier invoices screen" loading="lazy"></a></p>
+<p>Press <strong>Record an invoice</strong>.</p>
+<p><a class="shot" href="images/supplier-invoices/02-record.png"><img src="images/supplier-invoices/02-record.png" alt="Recording an invoice" loading="lazy"></a></p>
+<ol><li>Choose the <strong>Supplier</strong>, then <strong>Order it belongs to</strong>. The order's lines appear.</li><li>Enter the <strong>Invoice number</strong> and <strong>Invoice date</strong> as printed.</li><li>You can enter the <strong>Invoice total</strong>. It is kept for reference and <strong>is not checked</strong> against the lines.</li><li>On each line, enter <strong>what the invoice says</strong>: billed packs, free packs, price, discount and tax. Leave a line empty if the invoice does not bill it.</li><li>Press <strong>Record and check</strong>.</li></ol>
+<blockquote><p><strong>Type the figures from the invoice, not from the order.</strong> Copying the order hides the differences.</p></blockquote>
+<p>You need an order to record an invoice here. The same invoice number from the same supplier cannot be recorded twice, unless the earlier one was rejected.</p>
+<h2 id="2-read-the-differences">2. Read the differences</h2>
+<p>The invoice opens below the list.</p>
+<p><a class="shot" href="images/supplier-invoices/03-held.png"><img src="images/supplier-invoices/03-held.png" alt="An invoice held with two differences" loading="lazy"></a></p>
+<p>In this example the supplier billed 50 packs, but only 48 were accepted, and charged 45 instead of the ordered 42.</p>
+<div class="table"><table><thead><tr><th>Difference</th><th>What it means</th></tr></thead><tbody><tr><td>Billed more than was ordered</td><td>All invoices for the order together exceed the order</td></tr><tr><td>Billed more than has been received and accepted</td><td>You are being charged for goods you did not accept</td></tr><tr><td>More free packs billed than were received</td><td>The free quantity does not agree</td></tr><tr><td>The price, discount or tax rate differs from the order</td><td>The rate is not what was ordered</td></tr><tr><td>The product or pack differs from the order</td><td>The wrong item is on the line</td></tr></tbody></table></div>
+<p>Your pharmacy may allow small differences; with the standard settings it allows none.</p>
+<p>If goods have since been posted, or an order amendment approved, press <strong>Check again</strong>.</p>
+<p>The app may warn that an invoice looks like another from the same supplier. Nothing is blocked, so check before approving.</p>
+<h2 id="3-accept-a-difference">3. Accept a difference</h2>
+<p>Accept a difference only when you know it is right, for example the supplier told you of a new price.</p>
+<p>Press <strong>accept this difference</strong>, say why, note the supporting document if there is one, and press <strong>Accept difference</strong>.</p>
+<p><a class="shot" href="images/supplier-invoices/04-accept.png"><img src="images/supplier-invoices/04-accept.png" alt="Accepting a price difference" loading="lazy"></a></p>
+<p>The difference shows <strong>accepted</strong> with your reason, and keeps its history. If the figures change later, it opens again.</p>
+<p><a class="shot" href="images/supplier-invoices/05-accepted.png"><img src="images/supplier-invoices/05-accepted.png" alt="One difference accepted, one still open" loading="lazy"></a></p>
+<h2 id="4-reject-an-invoice">4. Reject an invoice</h2>
+<p>If the invoice is wrong, press <strong>Reject…</strong>, give a reason and press <strong>Reject invoice</strong>.</p>
+<p><a class="shot" href="images/supplier-invoices/06-reject.png"><img src="images/supplier-invoices/06-reject.png" alt="Rejecting an invoice" loading="lazy"></a></p>
+<p><a class="shot" href="images/supplier-invoices/07-rejected.png"><img src="images/supplier-invoices/07-rejected.png" alt="A rejected invoice" loading="lazy"></a></p>
+<p>A recorded invoice cannot be edited. If you typed it wrongly, reject it and record it again. Ask the supplier for a corrected invoice if the mistake is theirs.</p>
+<h2 id="5-approve-an-invoice">5. Approve an invoice</h2>
+<p><strong>Approve invoice</strong> works only when no difference is open. The app checks once more as you press it.</p>
+<p>Here the corrected invoice bills 48 packs at 42, so it is <strong>matched</strong>.</p>
+<p><a class="shot" href="images/supplier-invoices/09-matched.png"><img src="images/supplier-invoices/09-matched.png" alt="A matched invoice" loading="lazy"></a></p>
+<p><a class="shot" href="images/supplier-invoices/10-approved.png"><img src="images/supplier-invoices/10-approved.png" alt="An approved invoice" loading="lazy"></a></p>
+<blockquote><p>Approving and rejecting cannot be undone.</p></blockquote>
+<h2 id="6-find-an-invoice">6. Find an invoice</h2>
+<p>Use <strong>Show</strong> to list held, matched, approved or rejected invoices, and press <strong>Open</strong>.</p>
+<p><a class="shot" href="images/supplier-invoices/11-list.png"><img src="images/supplier-invoices/11-list.png" alt="The list of invoices" loading="lazy"></a></p>
+<p>A rejected invoice can still show a count of open differences. There is nothing more to do with it.</p>
+<h2 id="7-use-it-on-a-phone">7. Use it on a phone</h2>
+<img src="images/supplier-invoices/12-phone.png" alt="Supplier invoices on a phone" width="300">
+<h2 id="who-can-do-what">Who can do what</h2>
+<div class="table"><table><thead><tr><th>To do this</th><th>You need the permission</th></tr></thead><tbody><tr><td>See invoices</td><td><code>purchasing.read</code></td></tr><tr><td>Record an invoice, check again</td><td><code>purchasing.invoice.record</code></td></tr><tr><td>Accept a difference</td><td><code>purchasing.discrepancy.resolve</code></td></tr><tr><td>Approve or reject</td><td><code>purchasing.invoice.approve</code></td></tr></tbody></table></div>
+</article></main></body></html>

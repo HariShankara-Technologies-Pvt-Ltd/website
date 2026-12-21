@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Audit trail · PharmaAI guide</title><link rel="stylesheet" href="style.css"></head>
+<body><nav class="side" aria-label="Guides"><img src="logo.png" alt=""><b>HariShankara PharmaAI<br>User guide</b><a href="index.html">All modules</a><a href="home.html">Home and getting around</a><a href="new-sale.html">New sale</a><a href="invoices-returns.html">Invoices and returns</a><a href="checkout-payments.html">Checkout and payments</a><a href="prescriptions.html">Prescriptions</a><a href="customers.html">Customers and patients</a><a href="find-product.html">Find a product</a><a href="stock.html">Stock</a><a href="expiry-recalls.html">Expiry and recalls</a><a href="stock-control.html">Stock control</a><a href="warehouses.html">Warehouses</a><a href="purchasing.html">Purchasing</a><a href="requisitions.html">Requisitions</a><a href="goods-receiving.html">Goods receiving</a><a href="supplier-invoices.html">Supplier invoices</a><a href="replenishment.html">Replenishment</a><a href="suppliers.html">Suppliers</a><a href="supplier-terms.html">Supplier terms</a><a href="pricing.html">Prices and offers</a><a href="catalogue.html">Catalogue</a><a href="categories.html">Categories</a><a href="document-review.html">Document review</a><a href="reports.html">Reports</a><a href="operations.html">Operations</a><a href="users.html">Users</a><a href="roles.html">Roles</a><a href="audit-trail.html" aria-current="page">Audit trail</a><a href="security.html">Security and compliance</a><a href="monitoring.html">Monitoring</a><a href="mvp-pilot.html">MVP and pilot</a><a href="pilot-readiness.html">Pilot readiness</a></nav><main><article>
+<h1 id="audit-trail">Audit trail</h1>
+<p><strong>Menu:</strong> Administration → Audit trail</p>
+<p>The audit trail is the record of what was done in your pharmacy's system: sign-ins, access changes, refused requests and much of the daily work. Events cannot be edited from the app, and the app can check that none have been altered.</p>
+<blockquote><p>The pictures in this guide use sample data. What you can do depends on your role; see <a href="#who-can-do-what">Who can do what</a>.</p></blockquote>
+<p><strong>Looking at the audit trail is itself recorded.</strong></p>
+<h2 id="contents">Contents</h2>
+<ol><li><a href="#1-read-the-list">Read the list</a></li><li><a href="#2-what-the-actions-mean">What the actions mean</a></li><li><a href="#3-search-by-action">Search by action</a></li><li><a href="#4-check-that-nothing-was-altered">Check that nothing was altered</a></li></ol>
+<h2 id="1-read-the-list">1. Read the list</h2>
+<p><a class="shot" href="images/audit/01-list.png"><img src="images/audit/01-list.png" alt="The audit trail" loading="lazy"></a></p>
+<p>The newest events are at the top.</p>
+<div class="table"><table><thead><tr><th>Column</th><th>Meaning</th></tr></thead><tbody><tr><td><strong>#</strong></td><td>The event's number. Numbers run in order with no gaps</td></tr><tr><td><strong>When</strong></td><td>Date and time</td></tr><tr><td><strong>Action</strong></td><td>What was done</td></tr><tr><td><strong>Subject</strong></td><td>What it was done to, with the start of its internal ID. <strong>membership</strong> means a user</td></tr><tr><td><strong>Actor</strong></td><td>The name of the person who did it (their login if they have no name set), or <strong>system</strong></td></tr></tbody></table></div>
+<p>The subject is shown as an ID, not a name, and the list does not show the details of a change.</p>
+<p>The list opens with the latest 50 events. Press <strong>Load older events</strong> at the bottom for more. To see events recorded since you opened the page, reload it.</p>
+<h2 id="2-what-the-actions-mean">2. What the actions mean</h2>
+<p>The first word of an action is the area:</p>
+<div class="table"><table><thead><tr><th>Starts with</th><th>About</th><th>Example</th></tr></thead><tbody><tr><td><code>auth.</code></td><td>Signing in and passwords</td><td><code>auth.login_failed</code></td></tr><tr><td><code>authz.</code></td><td>A request that was refused</td><td><code>authz.denied</code></td></tr><tr><td><code>iam.</code></td><td>Users and their roles</td><td><code>iam.user_password_reset</code></td></tr><tr><td><code>inventory.</code></td><td>Stock and recalls</td><td><code>inventory.batch_recalled</code></td></tr><tr><td><code>purchasing.</code></td><td>Buying, <strong>and sales</strong></td><td><code>purchasing.sale_issued</code></td></tr><tr><td><code>customer.</code></td><td>Customers</td><td><code>customer.created</code></td></tr><tr><td><code>policy.</code></td><td>Changes to system rules</td><td><code>policy.changed</code></td></tr><tr><td><code>audit.</code></td><td>Looking at or checking this trail</td><td><code>audit.events_viewed</code></td></tr></tbody></table></div>
+<p>A sale you make appears as <code>purchasing.sale_issued</code>.</p>
+<p>Watch for repeated <code>auth.login_failed</code> or <code>authz.denied</code>, and for password resets or role changes nobody expected. Tell your administrator.</p>
+<h2 id="3-search-by-action">3. Search by action</h2>
+<p>This page cannot be filtered. If you have access to <strong>Administration → Security</strong>, open its <strong>Audit search</strong> tab.</p>
+<p><a class="shot" href="images/audit/04-search.png"><img src="images/audit/04-search.png" alt="Searching the audit trail" loading="lazy"></a></p>
+<p>Type the start of an action, such as <code>iam.</code> or <code>auth.login</code>, and press <strong>Search</strong>. It shows up to 50 of the latest matches.</p>
+<h2 id="4-check-that-nothing-was-altered">4. Check that nothing was altered</h2>
+<p>Press <strong>Verify chain integrity</strong>.</p>
+<p><a class="shot" href="images/audit/02-verify.png"><img src="images/audit/02-verify.png" alt="The check passed" loading="lazy"></a></p>
+<div class="table"><table><thead><tr><th>Result</th><th>Meaning</th></tr></thead><tbody><tr><td><strong>Intact</strong>, with the number of events checked</td><td>The recorded events fit together</td></tr><tr><td><strong>Problem at event ...</strong></td><td>An event is missing or has been changed. Do not try to fix anything. Note the message and tell your administrator and HariShankara at once</td></tr></tbody></table></div>
+<h2 id="using-a-phone">Using a phone</h2>
+<p>Swipe the table sideways to see all the columns.</p>
+<img src="images/audit/05-phone.png" alt="The audit trail on a phone" width="300">
+<h2 id="who-can-do-what">Who can do what</h2>
+<div class="table"><table><thead><tr><th>To do this</th><th>You need permission to</th></tr></thead><tbody><tr><td>Read the audit trail</td><td>View audit events</td></tr><tr><td>Verify the chain</td><td>Verify the audit chain</td></tr><tr><td>Search by action</td><td>Use the Security screen</td></tr></tbody></table></div>
+</article></main></body></html>

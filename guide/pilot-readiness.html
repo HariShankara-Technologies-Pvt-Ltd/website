@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Pilot readiness · PharmaAI guide</title><link rel="stylesheet" href="style.css"></head>
+<body><nav class="side" aria-label="Guides"><img src="logo.png" alt=""><b>HariShankara PharmaAI<br>User guide</b><a href="index.html">All modules</a><a href="home.html">Home and getting around</a><a href="new-sale.html">New sale</a><a href="invoices-returns.html">Invoices and returns</a><a href="checkout-payments.html">Checkout and payments</a><a href="prescriptions.html">Prescriptions</a><a href="customers.html">Customers and patients</a><a href="find-product.html">Find a product</a><a href="stock.html">Stock</a><a href="expiry-recalls.html">Expiry and recalls</a><a href="stock-control.html">Stock control</a><a href="warehouses.html">Warehouses</a><a href="purchasing.html">Purchasing</a><a href="requisitions.html">Requisitions</a><a href="goods-receiving.html">Goods receiving</a><a href="supplier-invoices.html">Supplier invoices</a><a href="replenishment.html">Replenishment</a><a href="suppliers.html">Suppliers</a><a href="supplier-terms.html">Supplier terms</a><a href="pricing.html">Prices and offers</a><a href="catalogue.html">Catalogue</a><a href="categories.html">Categories</a><a href="document-review.html">Document review</a><a href="reports.html">Reports</a><a href="operations.html">Operations</a><a href="users.html">Users</a><a href="roles.html">Roles</a><a href="audit-trail.html">Audit trail</a><a href="security.html">Security and compliance</a><a href="monitoring.html">Monitoring</a><a href="mvp-pilot.html">MVP and pilot</a><a href="pilot-readiness.html" aria-current="page">Pilot readiness</a></nav><main><article>
+<h1 id="pilot-readiness">Pilot readiness</h1>
+<p><strong>Menu:</strong> Administration → Pilot readiness</p>
+<p>This screen is a checklist of what must be settled before the pilot: which workflows are in it, the important decisions, the reviews by outside specialists, other preparation items, and where AI might be used. It was copied from the planning documents.</p>
+<blockquote><p>The pictures in this guide use sample data. What you can do depends on your role; see <a href="#who-can-do-what">Who can do what</a>.</p></blockquote>
+<p><strong>This screen only records what people decide. It does not switch any feature on or off. It is separate from <a href="mvp-pilot.html">MVP and pilot</a>: nothing entered here changes the release gates there.</strong></p>
+<h2 id="contents">Contents</h2>
+<ol><li><a href="#1-overview">Overview</a></li><li><a href="#2-workflows">Workflows</a></li><li><a href="#3-p0-decisions">P0 decisions</a></li><li><a href="#4-independent-reviews">Independent reviews</a></li><li><a href="#5-readiness-items">Readiness items</a></li><li><a href="#6-ai-use-cases">AI use cases</a></li></ol>
+<h2 id="1-overview">1. Overview</h2>
+<p><a class="shot" href="images/pilot-readiness/02-adopted.png"><img src="images/pilot-readiness/02-adopted.png" alt="The Pilot readiness overview" loading="lazy"></a></p>
+<p>It counts what is closed or completed. A red line appears here if a workflow has been pulled out of the pilot because one of its decisions is open again.</p>
+<p><strong>Take over the plan's 2026-11-12 baseline</strong> records the choices already written in the plan, for workflows nobody has touched yet. It puts nothing in the pilot, and pressing it twice does no harm.</p>
+<h2 id="2-workflows">2. Workflows</h2>
+<p>A workflow is one part of the daily work, numbered WF-01 to WF-21. Each shows its state, what the plan says, and the decisions it needs.</p>
+<p><a class="shot" href="images/pilot-readiness/03-workflows.png"><img src="images/pilot-readiness/03-workflows.png" alt="Workflows" loading="lazy"></a></p>
+<ol><li>Write the reason in <strong>Why</strong> at the <strong>top of the list</strong>. It is needed for every change.</li><li>Press one of the buttons on the workflow.</li></ol>
+<div class="table"><table><thead><tr><th>Button</th><th>Meaning</th></tr></thead><tbody><tr><td>Select</td><td>You intend to include it</td></tr><tr><td>Put in the pilot</td><td>Refused while any P0 decision it needs is open</td></tr><tr><td>Leave out</td><td>Not part of the pilot. Refused for security, audit, backup, recovery and testing</td></tr></tbody></table></div>
+<p>A red message at the top says why a change was refused.</p>
+<h2 id="3-p0-decisions">3. P0 decisions</h2>
+<p><strong>P0</strong> decisions must be closed before the workflows that need them can join the pilot. The list has 32 decisions, DEC-001 to DEC-032; 26 are P0 and the rest are marked <strong>can be deferred</strong>.</p>
+<ul><li><strong>Start</strong> marks a decision as being worked on.</li><li><strong>To close one:</strong> press <strong>Close</strong> on the decision, write <strong>What was decided</strong> and the <strong>Evidence</strong> (such as meeting minutes), then press <strong>Close this decision</strong>.</li></ul>
+<p><a class="shot" href="images/pilot-readiness/05-decision-close.png"><img src="images/pilot-readiness/05-decision-close.png" alt="The boxes for closing a decision" loading="lazy"></a></p>
+<p>A decision marked <strong>needs review</strong> cannot be closed until that review is completed. A closed decision cannot be reopened from this screen.</p>
+<h2 id="4-independent-reviews">4. Independent reviews</h2>
+<p>Four reviews by specialists from outside: pharmacy and compliance, tax and legal, privacy, and security.</p>
+<p><a class="shot" href="images/pilot-readiness/06-reviews.png"><img src="images/pilot-readiness/06-reviews.png" alt="Independent reviews" loading="lazy"></a></p>
+<p>Each review has its own <strong>Reviewer</strong> and <strong>Report or reference</strong> boxes.</p>
+<ol><li>Write the reviewer's name under that review.</li><li>Press <strong>Record as arranged</strong>.</li><li>When the report arrives, write its reference in <strong>Report or reference</strong> and press <strong>Record as completed</strong>.</li></ol>
+<h2 id="5-readiness-items">5. Readiness items</h2>
+<p>Twelve preparation items, RDY-001 to RDY-012, each with who owns it and what closes it.</p>
+<p><a class="shot" href="images/pilot-readiness/07-items.png"><img src="images/pilot-readiness/07-items.png" alt="Readiness items" loading="lazy"></a></p>
+<p><strong>Partly done:</strong> write a note in <strong>Note</strong> at the top of the list, then press <strong>Partly done</strong> on the item.</p>
+<p><strong>To close an item:</strong></p>
+<ol><li>Press <strong>Close</strong> on the item.</li><li>Write <strong>What was done</strong> and the <strong>Evidence</strong>, such as a document or meeting minutes.</li><li>Press <strong>Close this item</strong>.</li></ol>
+<p>A closed item shows its evidence, and the Overview count goes up. It cannot be reopened from this screen.</p>
+<h2 id="6-ai-use-cases">6. AI use cases</h2>
+<p>Seven places where AI could help, with the safeguards each would need. <strong>You can only look; none can be selected on this screen.</strong></p>
+<p><a class="shot" href="images/pilot-readiness/08-ai.png"><img src="images/pilot-readiness/08-ai.png" alt="AI use cases" loading="lazy"></a></p>
+<h2 id="using-a-phone">Using a phone</h2>
+<p>Everything is stacked one item below another, so the lists are long.</p>
+<img src="images/pilot-readiness/10-phone.png" alt="Pilot readiness on a phone" width="300">
+<h2 id="who-can-do-what">Who can do what</h2>
+<div class="table"><table><thead><tr><th>Action</th><th>Who</th></tr></thead><tbody><tr><td>See the screen</td><td>A role with permission to see the pilot</td></tr><tr><td>Select a workflow, start a decision, record a review as arranged, mark an item partly done</td><td>A role with permission to record readiness</td></tr><tr><td>Put a workflow in or leave it out, close a decision or a readiness item, complete a review, take over the baseline</td><td>A role with permission to decide readiness, signed in with two-step verification</td></tr></tbody></table></div>
+<p>At first only <strong>Tenant administrator</strong> has these permissions.</p>
+</article></main></body></html>
