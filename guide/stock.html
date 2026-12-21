@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Stock · PharmaAI guide</title><link rel="stylesheet" href="style.css"></head>
+<body><nav class="side" aria-label="Guides"><img src="logo.png" alt=""><b>HariShankara PharmaAI<br>User guide</b><a href="index.html">All modules</a><a href="home.html">Home and getting around</a><a href="new-sale.html">New sale</a><a href="invoices-returns.html">Invoices and returns</a><a href="checkout-payments.html">Checkout and payments</a><a href="prescriptions.html">Prescriptions</a><a href="customers.html">Customers and patients</a><a href="find-product.html">Find a product</a><a href="stock.html" aria-current="page">Stock</a><a href="expiry-recalls.html">Expiry and recalls</a><a href="stock-control.html">Stock control</a><a href="warehouses.html">Warehouses</a><a href="purchasing.html">Purchasing</a><a href="requisitions.html">Requisitions</a><a href="goods-receiving.html">Goods receiving</a><a href="supplier-invoices.html">Supplier invoices</a><a href="replenishment.html">Replenishment</a><a href="suppliers.html">Suppliers</a><a href="supplier-terms.html">Supplier terms</a><a href="pricing.html">Prices and offers</a><a href="catalogue.html">Catalogue</a><a href="categories.html">Categories</a><a href="document-review.html">Document review</a><a href="reports.html">Reports</a><a href="operations.html">Operations</a><a href="users.html">Users</a><a href="roles.html">Roles</a><a href="audit-trail.html">Audit trail</a><a href="security.html">Security and compliance</a><a href="monitoring.html">Monitoring</a><a href="mvp-pilot.html">MVP and pilot</a><a href="pilot-readiness.html">Pilot readiness</a></nav><main><article>
+<h1 id="stock">Stock</h1>
+<p><strong>Menu:</strong> Inventory → Stock</p>
+<p>The Stock screen shows what you have, batch by batch, and when each batch expires. Expired and held stock is kept apart and is never sold.</p>
+<blockquote><p>The pictures in this guide use sample data. Your products, branches and dates will be different. The buttons you see depend on your role; see <a href="#who-can-do-what">Who can do what</a>.</p></blockquote>
+<h2 id="contents">Contents</h2>
+<ol><li><a href="#1-read-the-stock-list">Read the stock list</a></li><li><a href="#2-find-a-batch">Find a batch</a></li><li><a href="#3-add-stock-you-have-received">Add stock you have received</a></li><li><a href="#4-check-which-batch-will-be-sold-first">Check which batch will be sold first</a></li><li><a href="#5-put-stock-on-hold-or-release-it">Put stock on hold, or release it</a></li><li><a href="#6-recall-a-batch">Recall a batch</a></li><li><a href="#7-dispose-of-stock">Dispose of stock</a></li><li><a href="#8-see-a-batchs-history-or-correct-it">See a batch's history or correct it</a></li><li><a href="#9-set-the-stock-rules">Set the stock rules</a></li><li><a href="#10-use-it-on-a-phone">Use it on a phone</a></li></ol>
+<h2 id="1-read-the-stock-list">1. Read the stock list</h2>
+<p><a class="shot" href="images/stock/01-stock-list.png"><img src="images/stock/01-stock-list.png" alt="The stock list" loading="lazy"></a></p>
+<p>Each row is one batch of one product in the chosen branch.</p>
+<div class="table"><table><thead><tr><th>Column</th><th>What it tells you</th></tr></thead><tbody><tr><td>Product and batch</td><td>The product name and batch number</td></tr><tr><td>Expiry</td><td>The expiry date, and how many days are left</td></tr><tr><td>Available</td><td>How much can be sold, unless the row says <strong>Not saleable</strong></td></tr><tr><td>Held</td><td>How much is on hold or recalled</td></tr></tbody></table></div>
+<div class="table"><table><thead><tr><th>Label</th><th>Meaning</th><th>What to do</th></tr></thead><tbody><tr><td><strong>expired</strong></td><td>Past its expiry date. It is not sold.</td><td><a href="#7-dispose-of-stock">Dispose of it</a></td></tr><tr><td><strong>expiring soon</strong></td><td>Within the warning period set in the <a href="#9-set-the-stock-rules">stock rules</a></td><td>Sell it first, or follow your return arrangement</td></tr><tr><td><strong>recalled</strong></td><td>Blocked at every branch</td><td>Keep it apart</td></tr><tr><td><strong>details not checked</strong></td><td>The product's details have not yet been verified</td><td>Ask whoever maintains your product details</td></tr></tbody></table></div>
+<h2 id="2-find-a-batch">2. Find a batch</h2>
+<ul><li><strong>Branch:</strong> choose whose stock you want to see.</li><li><strong>Find a product or batch:</strong> type a product name or batch number.</li><li><strong>Show:</strong> All stock, Expired (to dispose of), Expiring soon, or On hold or recalled.</li></ul>
+<p><a class="shot" href="images/stock/02-filter-held.png"><img src="images/stock/02-filter-held.png" alt="The list filtered to held and recalled stock" loading="lazy"></a></p>
+<h2 id="3-add-stock-you-have-received">3. Add stock you have received</h2>
+<p>Use this to record stock directly. For goods that arrive against a purchase order, use <strong>Goods receiving</strong>.</p>
+<ol><li>Press <strong>Add stock</strong>.</li><li>Type part of the product name and choose the product.
+<p><a class="shot" href="images/stock/03-add-stock-search.png"><img src="images/stock/03-add-stock-search.png" alt="Searching for a product" loading="lazy"></a></p></li></ol>
+<ol><li>Under <strong>Record stock received</strong>, fill in:
+<ul><li><strong>Counted in:</strong> the unit, for example tablet.</li><li><strong>How many:</strong> the quantity.</li><li><strong>Batch number</strong> and <strong>Expiry date:</strong> copy them from the pack. They are optional unless your <a href="#9-set-the-stock-rules">stock rules</a> require them, but enter them whenever the pack shows them.</li></ul>
+<p><a class="shot" href="images/stock/04-add-stock-form.png"><img src="images/stock/04-add-stock-form.png" alt="The form filled in" loading="lazy"></a></p></li></ol>
+<ol><li>Press <strong>Record stock</strong>. You will see <strong>Stock recorded</strong> and the batch appears in the list.
+<p><a class="shot" href="images/stock/05-stock-recorded.png"><img src="images/stock/05-stock-recorded.png" alt="The new batch in the list" loading="lazy"></a></p></li></ol>
+<p>If <strong>Record stock</strong> cannot be used for a product, check that the product has a stock unit set in the Catalogue.</p>
+<h2 id="4-check-which-batch-will-be-sold-first">4. Check which batch will be sold first</h2>
+<ol><li>Press <strong>Add stock</strong> and choose the product.</li><li>Under <strong>What would be sold first?</strong>, enter a quantity and press <strong>Show</strong>.</li></ol>
+<p><a class="shot" href="images/stock/06-sold-first.png"><img src="images/stock/06-sold-first.png" alt="Batches in the order they would be taken" loading="lazy"></a></p>
+<p>The batch that expires first is taken first. In the picture, 550 tablets come from two batches. If there is not enough, the screen says how much is short, and lists any batches it will not offer.</p>
+<h2 id="5-put-stock-on-hold-or-release-it">5. Put stock on hold, or release it</h2>
+<p>Hold stock when it should not be sold for now, for example damaged packs or a quality doubt.</p>
+<ol><li>Press <strong>Hold</strong> on the batch.</li><li>Enter <strong>how many</strong> and the <strong>reason</strong>.</li><li>Press <strong>Put on hold</strong>.</li></ol>
+<p><a class="shot" href="images/stock/07-hold.png"><img src="images/stock/07-hold.png" alt="Putting 40 tablets on hold" loading="lazy"></a></p>
+<p>The held quantity moves from <strong>Available</strong> to <strong>Held</strong>.</p>
+<p><a class="shot" href="images/stock/08-after-hold.png"><img src="images/stock/08-after-hold.png" alt="The batch after the hold" loading="lazy"></a></p>
+<p>To make it saleable again, press <strong>Release</strong>, enter the quantity and the reason. With the standard settings, direct release is refused and the screen sends you to <strong>Expiry and recalls</strong> to have the batch inspected and approved.</p>
+<h2 id="6-recall-a-batch">6. Recall a batch</h2>
+<ol><li>Press <strong>More</strong> on the batch, then <strong>Recall</strong>.
+<p><a class="shot" href="images/stock/09-more-menu.png"><img src="images/stock/09-more-menu.png" alt="The More menu" loading="lazy"></a></p></li></ol>
+<ol><li>Enter the reason, for example the manufacturer's notice, and confirm with <strong>Recall batch</strong>.
+<p><a class="shot" href="images/stock/10-recall.png"><img src="images/stock/10-recall.png" alt="Recalling a batch" loading="lazy"></a></p></li></ol>
+<p><strong>A recall blocks the batch at every branch</strong>, not only the one you are looking at. If you later use <strong>Lift recall</strong>, the stock stays on hold until it is released. The recall also appears in the <a href="expiry-recalls.html#5-follow-and-close-a-recall">Recalls list</a>, where you follow and close it. To record the notice reference and who issued it, open the recall there instead.</p>
+<h2 id="7-dispose-of-stock">7. Dispose of stock</h2>
+<p><strong>Dispose</strong> appears on expired, held and recalled batches.</p>
+<p>With the standard settings you cannot dispose of stock directly from this screen. You will see the message below. Press <strong>Go to Expiry and recalls</strong> and ask for the batch to be inspected and approved.</p>
+<p><a class="shot" href="images/stock/11-dispose-needs-approval.png"><img src="images/stock/11-dispose-needs-approval.png" alt="Disposal needs inspection and approval" loading="lazy"></a></p>
+<h2 id="8-see-a-batchs-history-or-correct-it">8. See a batch's history or correct it</h2>
+<p>Press <strong>More</strong> → <strong>History</strong> to see everything that has happened to the batch: what was done, how much, when, and the reason. The history appears below the list.</p>
+<p><a class="shot" href="images/stock/12-history.png"><img src="images/stock/12-history.png" alt="History of a batch" loading="lazy"></a></p>
+<p>If a batch number or expiry date was typed wrongly, press <strong>More</strong> → <strong>Correct</strong>. The earlier values stay in the batch history.</p>
+<h2 id="9-set-the-stock-rules">9. Set the stock rules</h2>
+<p>Press <strong>Stock rules</strong> to see the rules. Only someone with permission to manage policies, usually a manager, can change them.</p>
+<p><a class="shot" href="images/stock/13-stock-rules.png"><img src="images/stock/13-stock-rules.png" alt="Stock rules" loading="lazy"></a></p>
+<div class="table"><table><thead><tr><th>Rule</th><th>What it does</th><th>Until you choose</th></tr></thead><tbody><tr><td>Must be received with a batch number and expiry</td><td>Makes both compulsory for the ticked product types</td><td>Nothing is compulsory</td></tr><tr><td>Warn this many days before expiry</td><td>Marks batches <strong>expiring soon</strong> (1 to 1095 days)</td><td>No warning</td></tr><tr><td>A pack that prints only month and year</td><td>Refuse it, or treat it as the last day of that month</td><td>It is refused</td></tr></tbody></table></div>
+<p>Give a reason for the change and press <strong>Save rules</strong>.</p>
+<h2 id="10-use-it-on-a-phone">10. Use it on a phone</h2>
+<p>The same screen works on a phone. Each batch is shown as a card with its buttons underneath.</p>
+<img src="images/stock/14-phone.png" alt="The stock screen on a phone" width="300">
+<h2 id="who-can-do-what">Who can do what</h2>
+<div class="table"><table><thead><tr><th>To</th><th>You need the permission</th></tr></thead><tbody><tr><td>See the Stock screen</td><td><code>inventory.read</code></td></tr><tr><td>Add stock</td><td><code>inventory.receive</code></td></tr><tr><td>Hold or recall</td><td><code>inventory.quarantine</code></td></tr><tr><td>Release or lift a recall</td><td><code>inventory.release</code></td></tr><tr><td>Dispose</td><td><code>inventory.dispose</code></td></tr><tr><td>Correct batch details</td><td><code>inventory.batch.manage</code></td></tr><tr><td>Change stock rules</td><td><code>policy.manage</code></td></tr></tbody></table></div>
+<p>Your administrator gives permissions through <strong>Roles</strong>. If a button is missing, your role does not include it, or the action does not apply to that batch.</p>
+</article></main></body></html>

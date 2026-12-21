@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Goods receiving · PharmaAI guide</title><link rel="stylesheet" href="style.css"></head>
+<body><nav class="side" aria-label="Guides"><img src="logo.png" alt=""><b>HariShankara PharmaAI<br>User guide</b><a href="index.html">All modules</a><a href="home.html">Home and getting around</a><a href="new-sale.html">New sale</a><a href="invoices-returns.html">Invoices and returns</a><a href="checkout-payments.html">Checkout and payments</a><a href="prescriptions.html">Prescriptions</a><a href="customers.html">Customers and patients</a><a href="find-product.html">Find a product</a><a href="stock.html">Stock</a><a href="expiry-recalls.html">Expiry and recalls</a><a href="stock-control.html">Stock control</a><a href="warehouses.html">Warehouses</a><a href="purchasing.html">Purchasing</a><a href="requisitions.html">Requisitions</a><a href="goods-receiving.html" aria-current="page">Goods receiving</a><a href="supplier-invoices.html">Supplier invoices</a><a href="replenishment.html">Replenishment</a><a href="suppliers.html">Suppliers</a><a href="supplier-terms.html">Supplier terms</a><a href="pricing.html">Prices and offers</a><a href="catalogue.html">Catalogue</a><a href="categories.html">Categories</a><a href="document-review.html">Document review</a><a href="reports.html">Reports</a><a href="operations.html">Operations</a><a href="users.html">Users</a><a href="roles.html">Roles</a><a href="audit-trail.html">Audit trail</a><a href="security.html">Security and compliance</a><a href="monitoring.html">Monitoring</a><a href="mvp-pilot.html">MVP and pilot</a><a href="pilot-readiness.html">Pilot readiness</a></nav><main><article>
+<h1 id="goods-receiving">Goods receiving</h1>
+<p><strong>Menu:</strong> Purchasing → Goods receiving</p>
+<p>Use this screen to check what a supplier delivered, line by line, and post it to stock.</p>
+<blockquote><p>The pictures in this guide use sample data. The buttons you see depend on your role; see <a href="#who-can-do-what">Who can do what</a>.</p></blockquote>
+<p><strong>Goods that arrive are not stock.</strong> They enter stock only when the receipt is <strong>posted</strong>, and only the accepted packs go in.</p>
+<div class="table"><table><thead><tr><th>Tab</th><th>Use it to</th></tr></thead><tbody><tr><td><strong>Receipts</strong></td><td>Inspect and post deliveries</td></tr><tr><td><strong>Excess waiting</strong></td><td>Decide about packs sent beyond the order</td></tr><tr><td><strong>Emergency receipt</strong></td><td>Record goods that arrived with no order</td></tr></tbody></table></div>
+<p>A delivery against an order is first recorded on the order itself; see <a href="purchasing.html#7-record-the-goods-received">Purchasing</a>. It then appears here.</p>
+<h2 id="contents">Contents</h2>
+<ol><li><a href="#1-find-a-receipt">Find a receipt</a></li><li><a href="#2-inspect-each-line">Inspect each line</a></li><li><a href="#3-post-to-stock">Post to stock</a></li><li><a href="#4-decide-about-excess-goods">Decide about excess goods</a></li><li><a href="#5-see-the-trail">See the trail</a></li><li><a href="#6-cancel-a-receipt">Cancel a receipt</a></li><li><a href="#7-receive-goods-with-no-order">Receive goods with no order</a></li><li><a href="#8-use-it-on-a-phone">Use it on a phone</a></li></ol>
+<h2 id="1-find-a-receipt">1. Find a receipt</h2>
+<p><a class="shot" href="images/goods-receiving/01-receipts.png"><img src="images/goods-receiving/01-receipts.png" alt="The list of receipts" loading="lazy"></a></p>
+<p>Use <strong>Show</strong> to list receipts not posted yet, posted or cancelled. <strong>Where it stands</strong> tells you what is next:</p>
+<div class="table"><table><thead><tr><th>Where it stands</th><th>Meaning</th></tr></thead><tbody><tr><td>Being recorded</td><td>Nothing inspected yet</td></tr><tr><td>Being inspected</td><td>Some lines inspected</td></tr><tr><td>Held</td><td>An emergency receipt waiting for authorisation</td></tr><tr><td>Inspected: a check failed</td><td>A line with a Wrong check still has packs accepted, so it cannot be posted</td></tr><tr><td>Inspected, ready to post</td><td>Every line has been inspected and can be posted</td></tr><tr><td>Posted</td><td>Accepted goods are in stock</td></tr><tr><td>Posted: excess waiting</td><td>Extra packs still need a decision</td></tr><tr><td>Cancelled</td><td>Nothing entered stock</td></tr></tbody></table></div>
+<p>Press <strong>Open</strong> to see a receipt.</p>
+<p><a class="shot" href="images/goods-receiving/02-receipt.png"><img src="images/goods-receiving/02-receipt.png" alt="An opened receipt" loading="lazy"></a></p>
+<p><strong>Arrived</strong> is split into <strong>Accepted</strong>, <strong>Rejected / damaged</strong> and <strong>Excess</strong>. Check these against the delivery before going on. If they are wrong, <a href="#6-cancel-a-receipt">cancel the receipt</a> and record it again.</p>
+<h2 id="2-inspect-each-line">2. Inspect each line</h2>
+<p>Hold the pack in your hand. For each line choose <strong>Correct</strong> or <strong>Wrong</strong> for <strong>Product</strong>, <strong>Pack</strong>, <strong>Quantity</strong>, <strong>Batch</strong> and <strong>Expiry</strong>. Then press <strong>Save inspection</strong>.</p>
+<p><a class="shot" href="images/goods-receiving/03-inspect.png"><img src="images/goods-receiving/03-inspect.png" alt="Inspecting two lines, one with a wrong quantity" loading="lazy"></a></p>
+<ul><li>If anything is <strong>Wrong</strong>, say what in <strong>What is wrong</strong>.</li><li><strong>Not applicable</strong> is for batch or expiry on products that do not need them.</li><li>You can note a photo, certificate or log reference.</li><li>If the printed values are marked as uncertain, read them again and tick the box to confirm.</li></ul>
+<p><strong>Choose &quot;Correct&quot; only for what you have actually checked.</strong></p>
+<h2 id="3-post-to-stock">3. Post to stock</h2>
+<p>Press <strong>Post to stock</strong>.</p>
+<p>A line with a <strong>Wrong</strong> check cannot have anything accepted, so posting is refused:</p>
+<p><a class="shot" href="images/goods-receiving/04-failed-check.png"><img src="images/goods-receiving/04-failed-check.png" alt="Posting refused because a check failed" loading="lazy"></a></p>
+<p>Do not change the check just to get past this. If the goods really are wrong, cancel the receipt and record it again with those packs as rejected or damaged. Change the check only if you marked it wrongly.</p>
+<p><a class="shot" href="images/goods-receiving/05-posted.png"><img src="images/goods-receiving/05-posted.png" alt="A posted receipt" loading="lazy"></a></p>
+<blockquote><p><strong>Posting cannot be undone.</strong></p></blockquote>
+<p>Rejected, damaged, short and excess packs do not enter stock.</p>
+<h2 id="4-decide-about-excess-goods">4. Decide about excess goods</h2>
+<p>Extra packs stay out of stock and cannot be sold until someone decides. After posting, open the receipt, or go to <strong>Excess waiting</strong> and press <strong>Decide</strong>.</p>
+<p><a class="shot" href="images/goods-receiving/10-excess-waiting.png"><img src="images/goods-receiving/10-excess-waiting.png" alt="Excess waiting for a decision" loading="lazy"></a></p>
+<p><a class="shot" href="images/goods-receiving/06-excess.png"><img src="images/goods-receiving/06-excess.png" alt="The excess decision boxes" loading="lazy"></a></p>
+<p>Choose <strong>What to do</strong>, the number of <strong>Packs</strong> and <strong>Why</strong>, then press <strong>Record decision</strong>.</p>
+<div class="table"><table><thead><tr><th>Choice</th><th>What happens</th></tr></thead><tbody><tr><td><strong>Accept it into stock</strong></td><td>The packs enter stock</td></tr><tr><td><strong>Reject it</strong></td><td>The packs are recorded as rejected</td></tr><tr><td><strong>Return it to the supplier</strong></td><td>The packs are recorded as to be returned</td></tr></tbody></table></div>
+<p><strong>Reject and Return only record the decision.</strong> Arrange the return with the supplier yourself.</p>
+<p>The person who recorded the delivery cannot accept its excess, unless your pharmacy has allowed self-approval.</p>
+<p><a class="shot" href="images/goods-receiving/07-accept-refused.png"><img src="images/goods-receiving/07-accept-refused.png" alt="Accepting your own excess is refused" loading="lazy"></a></p>
+<p>You can decide part of the excess and leave the rest waiting. Here 2 of 3 packs are to be returned.</p>
+<p><a class="shot" href="images/goods-receiving/08-excess-returned.png"><img src="images/goods-receiving/08-excess-returned.png" alt="Two packs decided, one still waiting" loading="lazy"></a></p>
+<p>Accepting extra packs does not change the order. Ask for an <a href="purchasing.html#6-change-an-approved-order">amendment</a> so the supplier's invoice matches.</p>
+<h2 id="5-see-the-trail">5. See the trail</h2>
+<p>Press <strong>Show the trail from order to invoice</strong> to see the order, what entered stock and any invoice.</p>
+<p><a class="shot" href="images/goods-receiving/09-trail.png"><img src="images/goods-receiving/09-trail.png" alt="The trail for a receipt" loading="lazy"></a></p>
+<h2 id="6-cancel-a-receipt">6. Cancel a receipt</h2>
+<p>Only a receipt that is not posted can be cancelled. Press <strong>Cancel receipt…</strong>, give a reason and press <strong>Cancel receipt</strong>.</p>
+<p><a class="shot" href="images/goods-receiving/11-cancel.png"><img src="images/goods-receiving/11-cancel.png" alt="Cancelling a receipt" loading="lazy"></a></p>
+<h2 id="7-receive-goods-with-no-order">7. Receive goods with no order</h2>
+<p>This works only if your pharmacy has allowed it. It is off with the standard settings. Use it only when goods have arrived and there is no order.</p>
+<p><a class="shot" href="images/goods-receiving/12-emergency.png"><img src="images/goods-receiving/12-emergency.png" alt="Recording goods with no order" loading="lazy"></a></p>
+<ol><li>Open <strong>Emergency receipt</strong>.</li><li>Choose the <strong>Supplier</strong> and where the goods were <strong>Received at</strong>.</li><li>Say <strong>Why there is no order</strong>, and give the delivery note or challan.</li><li>Add each product with its pack, quantities, batch and expiry.</li><li>Press <strong>Record emergency receipt (draft)</strong>.</li></ol>
+<p>The receipt is <strong>held</strong> until someone authorises it. Open it, write why, and press <strong>Authorise</strong> or <strong>Refuse</strong>. The person who recorded it cannot decide it, unless your pharmacy has allowed self-approval.</p>
+<p><a class="shot" href="images/goods-receiving/14-held.png"><img src="images/goods-receiving/14-held.png" alt="An emergency receipt waiting to be authorised" loading="lazy"></a></p>
+<p><a class="shot" href="images/goods-receiving/15-authorised.png"><img src="images/goods-receiving/15-authorised.png" alt="An authorised emergency receipt" loading="lazy"></a></p>
+<p>Then inspect it and post it as usual. It does not create an order.</p>
+<h2 id="8-use-it-on-a-phone">8. Use it on a phone</h2>
+<img src="images/goods-receiving/16-phone.png" alt="Goods receiving on a phone" width="300">
+<h2 id="who-can-do-what">Who can do what</h2>
+<div class="table"><table><thead><tr><th>To do this</th><th>You need the permission</th></tr></thead><tbody><tr><td>See receipts</td><td><code>purchasing.read</code></td></tr><tr><td>Record or cancel a receipt, reject or return excess</td><td><code>purchasing.receive</code></td></tr><tr><td>Inspect</td><td><code>purchasing.receive.inspect</code></td></tr><tr><td>Post to stock</td><td><code>purchasing.receive.post</code></td></tr><tr><td>Accept excess into stock</td><td><code>purchasing.excess.approve</code></td></tr><tr><td>Record an emergency receipt</td><td><code>purchasing.receive.emergency</code></td></tr><tr><td>Authorise or refuse one</td><td><code>purchasing.receive.emergency.approve</code></td></tr></tbody></table></div>
+<p>Permissions can be limited to certain branches.</p>
+</article></main></body></html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Document review · PharmaAI guide</title><link rel="stylesheet" href="style.css"></head>
+<body><nav class="side" aria-label="Guides"><img src="logo.png" alt=""><b>HariShankara PharmaAI<br>User guide</b><a href="index.html">All modules</a><a href="home.html">Home and getting around</a><a href="new-sale.html">New sale</a><a href="invoices-returns.html">Invoices and returns</a><a href="checkout-payments.html">Checkout and payments</a><a href="prescriptions.html">Prescriptions</a><a href="customers.html">Customers and patients</a><a href="find-product.html">Find a product</a><a href="stock.html">Stock</a><a href="expiry-recalls.html">Expiry and recalls</a><a href="stock-control.html">Stock control</a><a href="warehouses.html">Warehouses</a><a href="purchasing.html">Purchasing</a><a href="requisitions.html">Requisitions</a><a href="goods-receiving.html">Goods receiving</a><a href="supplier-invoices.html">Supplier invoices</a><a href="replenishment.html">Replenishment</a><a href="suppliers.html">Suppliers</a><a href="supplier-terms.html">Supplier terms</a><a href="pricing.html">Prices and offers</a><a href="catalogue.html">Catalogue</a><a href="categories.html">Categories</a><a href="document-review.html" aria-current="page">Document review</a><a href="reports.html">Reports</a><a href="operations.html">Operations</a><a href="users.html">Users</a><a href="roles.html">Roles</a><a href="audit-trail.html">Audit trail</a><a href="security.html">Security and compliance</a><a href="monitoring.html">Monitoring</a><a href="mvp-pilot.html">MVP and pilot</a><a href="pilot-readiness.html">Pilot readiness</a></nav><main><article>
+<h1 id="document-review">Document review</h1>
+<p><strong>Menu:</strong> Catalogue → Document review</p>
+<p>Here you send a document, such as a supplier invoice, have its values picked out, and check each one before accepting the document.</p>
+<blockquote><p>The pictures in this guide use sample data. The buttons you see depend on your role; see <a href="#who-can-do-what">Who can do what</a>.</p></blockquote>
+<p><strong>Accepting a document records your checked values and nothing more.</strong> It creates no invoice, goods receipt or stock. Enter those on their own screens.</p>
+<p><strong>The system does not read your file.</strong> No scanning (OCR) engine or AI model is connected. You type or paste the text of the document yourself, and the values are picked out of that text.</p>
+<h2 id="contents">Contents</h2>
+<ul><li><a href="#1-switch-processing-on">1. Switch processing on</a></li><li><a href="#2-send-a-document">2. Send a document</a></li><li><a href="#3-check-the-values">3. Check the values</a></li><li><a href="#4-deal-with-warnings-and-products">4. Deal with warnings and products</a></li><li><a href="#5-accept-or-reject-the-document">5. Accept or reject the document</a></li><li><a href="#6-read-the-queue">6. Read the queue</a></li><li><a href="#using-a-phone">Using a phone</a></li><li><a href="#who-can-do-what">Who can do what</a></li></ul>
+<h2 id="1-switch-processing-on">1. Switch processing on</h2>
+<p>Processing is off when you start. Open <strong>Settings and governance</strong> to see the current state.</p>
+<p><a class="shot" href="images/document-review/01-settings-off.png"><img src="images/document-review/01-settings-off.png" alt="Processing is off" loading="lazy"></a></p>
+<p>Two things must be on:</p>
+<ol><li><strong>Processing for your pharmacy.</strong> There is no button for this on any screen. Ask your system support to switch it on.</li><li><strong>Each kind of document.</strong> Enter <strong>Why (for the next change)</strong>, then press <strong>Switch on</strong> beside the kind.</li></ol>
+<p><a class="shot" href="images/document-review/02-settings-on.png"><img src="images/document-review/02-settings-on.png" alt="Supplier invoices switched on" loading="lazy"></a></p>
+<p>Prescriptions, lab reports and consultation bills are <strong>sensitive</strong>: they are processed locally only, and need an extra permission to review.</p>
+<h2 id="2-send-a-document">2. Send a document</h2>
+<ol><li>On the <strong>Documents</strong> tab, choose the file (PDF, JPEG or PNG, up to 15 MB as standard).</li><li>Choose <strong>What kind of document</strong>, or let the system suggest.</li><li>Type or paste <strong>The text of the document</strong>.</li><li>Press <strong>Send for processing</strong>.</li></ol>
+<p>Write the text like this, one value per line, as <strong>name: value</strong>:</p>
+<p>``<code> Invoice No: INV-1042 Invoice Date: 15/12/2026 Supplier: Sample Distributors GSTIN: 36ABCDE1234F1Z5 Grand Total: 1250.00 Item | Qty | Rate | Amount Tab Paracetamol 650 mg | 10 | 25.00 | 250.00 </code>``</p>
+<ul><li>Text without a name and a colon is not picked up.</li><li>Enter dates as day/month/year.</li><li>For product lines, start with a heading row and separate the columns with <code>|</code>.</li></ul>
+<p><a class="shot" href="images/document-review/03-send.png"><img src="images/document-review/03-send.png" alt="Sending a supplier invoice" loading="lazy"></a></p>
+<p>Keep the file and the paper copy. The review screen does not show the file, so you check the values against your own copy.</p>
+<h2 id="3-check-the-values">3. Check the values</h2>
+<p>Press <strong>Open</strong> in the queue. Fields marked <code>*</code> are required.</p>
+<div class="table"><table><thead><tr><th>Column</th><th>What it shows</th></tr></thead><tbody><tr><td>On the document</td><td>The line of your text the value came from</td></tr><tr><td>Read by the machine</td><td>The value picked out, and how reliably it was matched</td></tr><tr><td>Decided by a person</td><td>Your decision</td></tr></tbody></table></div>
+<p>For each value marked <strong>needs a person</strong>:</p>
+<ul><li><strong>Accept</strong> if it is right.</li><li><strong>Correct</strong> if it is wrong or missing: enter the <strong>Value</strong> and <strong>Why</strong>.</li><li><strong>Reject</strong> if it should not be used: enter <strong>Why</strong>. A rejected required value stops the document being accepted.</li></ul>
+<p>A high confidence figure does not mean the value is right. An optional value that was not found needs no action.</p>
+<p><a class="shot" href="images/document-review/04-values.png"><img src="images/document-review/04-values.png" alt="Values waiting to be checked" loading="lazy"></a></p>
+<h2 id="4-deal-with-warnings-and-products">4. Deal with warnings and products</h2>
+<p>For each warning, enter <strong>Why</strong> and press <strong>It is real</strong> or <strong>Not a problem</strong>.</p>
+<div class="table"><table><thead><tr><th>Warning</th><th>Meaning</th></tr></thead><tbody><tr><td>Lines do not add up to the total</td><td>Check tax, discount and rounding</td></tr><tr><td>Date in the future, or more than a year old</td><td>Check the date</td></tr><tr><td>Invoice number already recorded</td><td>Stops acceptance unless you mark it <strong>Not a problem</strong>. Make sure it is not a second copy</td></tr><tr><td>Purchase order not found</td><td>Check the order number and supplier</td></tr><tr><td>Total differs from the order by over 20%</td><td>Check prices and quantities</td></tr></tbody></table></div>
+<p>For each product line, the system may suggest products and give reasons <strong>For</strong> and <strong>Against</strong>. Press <strong>This is the product</strong> or <strong>Not this one</strong>. Say why for any match that is not <strong>exact</strong>, and for every rejection. A score is a hint; compare the name, strength and form yourself. A line with no suggestion does not stop acceptance.</p>
+<p><a class="shot" href="images/document-review/05-findings.png"><img src="images/document-review/05-findings.png" alt="A warning and suggested products" loading="lazy"></a></p>
+<h2 id="5-accept-or-reject-the-document">5. Accept or reject the document</h2>
+<p>Enter why, then press <strong>Accept the document</strong> or <strong>Reject the document</strong>.</p>
+<p>Accepting needs every value decided, every required value present, every warning answered and every suggested product decided. If something is left, a message tells you what. You cannot change a document after you accept or reject it.</p>
+<p><a class="shot" href="images/document-review/06-decide.png"><img src="images/document-review/06-decide.png" alt="Accepting the document" loading="lazy"></a></p>
+<h2 id="6-read-the-queue">6. Read the queue</h2>
+<div class="table"><table><thead><tr><th>Status</th><th>Meaning</th></tr></thead><tbody><tr><td>needs review</td><td>Values are waiting for you</td></tr><tr><td>exception</td><td>It was not processed. The reason is shown under the status</td></tr><tr><td>accepted</td><td>Checked and accepted</td></tr><tr><td>rejected</td><td>Turned down</td></tr></tbody></table></div>
+<p>An exception cannot be restarted. Fix the cause, such as switching on that kind of document, and send the file again.</p>
+<p><a class="shot" href="images/document-review/07-queue.png"><img src="images/document-review/07-queue.png" alt="The queue with an exception" loading="lazy"></a></p>
+<p><strong>The text that was read and the history</strong>, at the foot of an opened document, shows what was sent and each step taken.</p>
+<h2 id="using-a-phone">Using a phone</h2>
+<p>The same screen works on a phone.</p>
+<img src="images/document-review/09-phone.png" alt="Document review on a phone" width="300">
+<h2 id="who-can-do-what">Who can do what</h2>
+<div class="table"><table><thead><tr><th>To do this</th><th>You need the permission</th></tr></thead><tbody><tr><td>Send a document</td><td><code>document.upload</code> and <code>ai.document.submit</code></td></tr><tr><td>See documents and settings</td><td><code>ai.document.read</code></td></tr><tr><td>Check and accept ordinary documents</td><td><code>ai.review</code></td></tr><tr><td>Check and accept sensitive documents</td><td><code>ai.review.sensitive</code></td></tr><tr><td>Choose products</td><td><code>ai.match.approve</code></td></tr><tr><td>Switch kinds of document on or off</td><td><code>ai.config.manage</code></td></tr></tbody></table></div>
+</article></main></body></html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Roles · PharmaAI guide</title><link rel="stylesheet" href="style.css"></head>
+<body><nav class="side" aria-label="Guides"><img src="logo.png" alt=""><b>HariShankara PharmaAI<br>User guide</b><a href="index.html">All modules</a><a href="home.html">Home and getting around</a><a href="new-sale.html">New sale</a><a href="invoices-returns.html">Invoices and returns</a><a href="checkout-payments.html">Checkout and payments</a><a href="prescriptions.html">Prescriptions</a><a href="customers.html">Customers and patients</a><a href="find-product.html">Find a product</a><a href="stock.html">Stock</a><a href="expiry-recalls.html">Expiry and recalls</a><a href="stock-control.html">Stock control</a><a href="warehouses.html">Warehouses</a><a href="purchasing.html">Purchasing</a><a href="requisitions.html">Requisitions</a><a href="goods-receiving.html">Goods receiving</a><a href="supplier-invoices.html">Supplier invoices</a><a href="replenishment.html">Replenishment</a><a href="suppliers.html">Suppliers</a><a href="supplier-terms.html">Supplier terms</a><a href="pricing.html">Prices and offers</a><a href="catalogue.html">Catalogue</a><a href="categories.html">Categories</a><a href="document-review.html">Document review</a><a href="reports.html">Reports</a><a href="operations.html">Operations</a><a href="users.html">Users</a><a href="roles.html" aria-current="page">Roles</a><a href="audit-trail.html">Audit trail</a><a href="security.html">Security and compliance</a><a href="monitoring.html">Monitoring</a><a href="mvp-pilot.html">MVP and pilot</a><a href="pilot-readiness.html">Pilot readiness</a></nav><main><article>
+<h1 id="roles">Roles</h1>
+<p><strong>Menu:</strong> Administration → Roles</p>
+<p>A role is a set of permissions, such as Cashier. This screen shows the roles you can give your staff and what each one allows. It is for looking only; you give roles under <a href="users.html">Users</a>.</p>
+<blockquote><p>The pictures in this guide use sample roles. Yours will differ. What you can do depends on your role; see <a href="#who-can-do-what">Who can do what</a>.</p></blockquote>
+<p><strong>Give each person only the roles their job needs.</strong></p>
+<h2 id="contents">Contents</h2>
+<ol><li><a href="#1-the-list-of-roles">The list of roles</a></li><li><a href="#2-reading-permissions">Reading permissions</a></li><li><a href="#3-choose-roles-for-a-person">Choose roles for a person</a></li><li><a href="#4-if-a-role-is-missing-or-wrong">If a role is missing or wrong</a></li></ol>
+<h2 id="1-the-list-of-roles">1. The list of roles</h2>
+<p><a class="shot" href="images/roles/01-list.png"><img src="images/roles/01-list.png" alt="The list of roles" loading="lazy"></a></p>
+<p>Each line shows a role, what it is for, and its permissions.</p>
+<div class="table"><table><thead><tr><th>Label</th><th>Meaning</th></tr></thead><tbody><tr><td>No label</td><td>Maintained by HariShankara</td></tr><tr><td><strong>starter</strong></td><td>The administrator role your pharmacy started with</td></tr><tr><td><strong>yours</strong></td><td>An older role made for your pharmacy only</td></tr></tbody></table></div>
+<p>The administrator role has a very long list, because it can do almost everything.</p>
+<h2 id="2-reading-permissions">2. Reading permissions</h2>
+<p>Permissions are shown as short codes. Read them from left to right: the area, then the action.</p>
+<div class="table"><table><thead><tr><th>Code</th><th>Means</th></tr></thead><tbody><tr><td><code>sales.create</code></td><td>Make a sale</td></tr><tr><td><code>sales.read</code></td><td>See invoices</td></tr><tr><td><code>product.read</code></td><td>See the catalogue</td></tr><tr><td><code>inventory.read</code></td><td>See stock</td></tr><tr><td><code>ops.shift.operate</code></td><td>Run your own cash shift</td></tr><tr><td><code>iam.user.manage</code></td><td>Add and manage users</td></tr></tbody></table></div>
+<p>The usual endings are <strong>read</strong> (look), <strong>create</strong> (add), <strong>manage</strong> (change) and <strong>approve</strong> (decide). The guide for each screen lists what you need under <strong>Who can do what</strong>.</p>
+<p>A person with several roles has all their permissions together.</p>
+<p>Some powerful permissions require two-step verification. This screen does not mark which; the person is asked to set it up when they sign in.</p>
+<h2 id="3-choose-roles-for-a-person">3. Choose roles for a person</h2>
+<ol><li>Find the job here and check its permissions.</li><li>Go to <strong>Users</strong>.</li><li>Tick the role when you <a href="users.html#2-add-a-user">add the person</a>, or press <a href="users.html#3-change-roles">Edit roles</a>.</li></ol>
+<p>You can only give a role if you hold all of its permissions yourself.</p>
+<h2 id="4-if-a-role-is-missing-or-wrong">4. If a role is missing or wrong</h2>
+<p>You cannot create or change roles. Ask HariShankara.</p>
+<p>A change HariShankara makes to a role applies to everyone who holds it.</p>
+<p>If HariShankara withdraws a role, it disappears from this list and stops allowing anything. It can still show against a person under Users until you next press <strong>Save roles</strong> for them, which removes it.</p>
+<h2 id="using-a-phone">Using a phone</h2>
+<p>Each role is shown as a card.</p>
+<img src="images/roles/02-phone.png" alt="Roles on a phone" width="300">
+<h2 id="who-can-do-what">Who can do what</h2>
+<div class="table"><table><thead><tr><th>To do this</th><th>You need permission to</th></tr></thead><tbody><tr><td>See the roles</td><td>View roles</td></tr><tr><td>Give or remove a role</td><td>Manage users</td></tr><tr><td>Create or change a role</td><td>Platform administrator only</td></tr></tbody></table></div>
+</article></main></body></html>

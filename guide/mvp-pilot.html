@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>MVP and pilot · PharmaAI guide</title><link rel="stylesheet" href="style.css"></head>
+<body><nav class="side" aria-label="Guides"><img src="logo.png" alt=""><b>HariShankara PharmaAI<br>User guide</b><a href="index.html">All modules</a><a href="home.html">Home and getting around</a><a href="new-sale.html">New sale</a><a href="invoices-returns.html">Invoices and returns</a><a href="checkout-payments.html">Checkout and payments</a><a href="prescriptions.html">Prescriptions</a><a href="customers.html">Customers and patients</a><a href="find-product.html">Find a product</a><a href="stock.html">Stock</a><a href="expiry-recalls.html">Expiry and recalls</a><a href="stock-control.html">Stock control</a><a href="warehouses.html">Warehouses</a><a href="purchasing.html">Purchasing</a><a href="requisitions.html">Requisitions</a><a href="goods-receiving.html">Goods receiving</a><a href="supplier-invoices.html">Supplier invoices</a><a href="replenishment.html">Replenishment</a><a href="suppliers.html">Suppliers</a><a href="supplier-terms.html">Supplier terms</a><a href="pricing.html">Prices and offers</a><a href="catalogue.html">Catalogue</a><a href="categories.html">Categories</a><a href="document-review.html">Document review</a><a href="reports.html">Reports</a><a href="operations.html">Operations</a><a href="users.html">Users</a><a href="roles.html">Roles</a><a href="audit-trail.html">Audit trail</a><a href="security.html">Security and compliance</a><a href="monitoring.html">Monitoring</a><a href="mvp-pilot.html" aria-current="page">MVP and pilot</a><a href="pilot-readiness.html">Pilot readiness</a></nav><main><article>
+<h1 id="mvp-and-pilot">MVP and pilot</h1>
+<p><strong>Menu:</strong> Administration → MVP and pilot</p>
+<p>This screen records the decisions for trying the system in one branch first (the pilot): which parts must be ready, when and where the pilot runs, the checks before it starts, problems found, and the decision to start or stop.</p>
+<blockquote><p>The pictures in this guide use sample data. What you can do depends on your role; see <a href="#who-can-do-what">Who can do what</a>.</p></blockquote>
+<p><strong>This screen only records what people decide. Starting, pausing or rolling back a pilot here does not switch anything on or off in the rest of the system.</strong></p>
+<h2 id="contents">Contents</h2>
+<ol><li><a href="#1-overview">Overview</a></li><li><a href="#2-scope-register">Scope register</a></li><li><a href="#3-pilot-set-up">Pilot set-up</a></li><li><a href="#4-release-gates">Release gates</a></li><li><a href="#5-test-traceability">Test traceability</a></li><li><a href="#6-defects-and-feedback">Defects and feedback</a></li><li><a href="#7-go-pause-roll-back">Go, pause, roll back</a></li></ol>
+<p><strong>Before you begin:</strong> scope changes and starting the pilot need <strong>two different people</strong>: one proposes, another approves.</p>
+<h2 id="1-overview">1. Overview</h2>
+<p><a class="shot" href="images/pilot/01-overview.png"><img src="images/pilot/01-overview.png" alt="The MVP and pilot overview" loading="lazy"></a></p>
+<p>It shows the state of the pilot, how many release gates are met, the counts of requirement areas, tests and defects, and what is waiting for a second person. <strong>What stops the pilot starting</strong> lists each gate not yet met, using a short code:</p>
+<div class="table"><table><thead><tr><th>Code</th><th>Gate</th></tr></thead><tbody><tr><td>WORKFLOWS</td><td>The important daily tasks pass their acceptance tests</td></tr><tr><td>DEFECTS</td><td>No unresolved critical defect or serious incident</td></tr><tr><td>PERMISSIONS</td><td>Roles checked, and everyone with privileged access has an authenticator</td></tr><tr><td>MIGRATION</td><td>Your data has been moved in and checked</td></tr><tr><td>BACKUP</td><td>A backup has been restored and checked</td></tr><tr><td>MONITORING</td><td>Monitoring, support and escalation are in place</td></tr><tr><td>TRAINING_UAT</td><td>Staff are trained and have accepted the system</td></tr><tr><td>ROLLBACK_DOCS</td><td>The steps for going back and recovering are written down</td></tr><tr><td>COMPLIANCE</td><td>The required approvals and evidence are available</td></tr></tbody></table></div>
+<p><strong>not attested</strong> means nobody has yet said whether it is met.</p>
+<h2 id="2-scope-register">2. Scope register</h2>
+<p>The system is divided into 29 requirement areas, D01 to D29. For each one you decide:</p>
+<div class="table"><table><thead><tr><th>Choice</th><th>Meaning</th></tr></thead><tbody><tr><td>Pilot-critical</td><td>The pilot cannot run without it</td></tr><tr><td>Needed for the MVP</td><td>Needed in the first full version</td></tr><tr><td>After the pilot</td><td>Can wait</td></tr><tr><td>Deferred</td><td>Put off</td></tr></tbody></table></div>
+<p>Every area starts as <strong>Not yet decided</strong>. <strong>Suggested</strong> is only advice and is never applied. Areas marked <strong>protected controls</strong> (safety, money or security) cannot be put after the pilot or deferred.</p>
+<p><strong>To propose:</strong></p>
+<ol><li>Press <strong>Propose a classification</strong> on the area.</li><li>The form opens under that area.</li><li>Choose the classification and write <strong>Why</strong>. For After the pilot or Deferred, also say what is lost or done by hand meanwhile.</li><li>Press <strong>Send for approval</strong>, or <strong>Cancel</strong> to close the form.</li></ol>
+<p><a class="shot" href="images/pilot/03-propose.png"><img src="images/pilot/03-propose.png" alt="Proposing a classification" loading="lazy"></a></p>
+<p><strong>To approve or refuse</strong> (a different person): find the area with <strong>Proposed:</strong> and press <strong>Approve</strong>, or write a reason in the box at the bottom of the list and press <strong>Refuse</strong>.</p>
+<p><a class="shot" href="images/pilot/04-scope-proposed.png"><img src="images/pilot/04-scope-proposed.png" alt="Proposals waiting to be approved" loading="lazy"></a></p>
+<h2 id="3-pilot-set-up">3. Pilot set-up</h2>
+<p>Choose the branch, the start and end dates and the number of users, write <strong>Why this change</strong>, and press <strong>Save as a new version</strong>. Earlier versions are kept.</p>
+<p><a class="shot" href="images/pilot/05-setup.png"><img src="images/pilot/05-setup.png" alt="Pilot set-up" loading="lazy"></a></p>
+<h2 id="4-release-gates">4. Release gates</h2>
+<p><a class="shot" href="images/pilot/06-gates.png"><img src="images/pilot/06-gates.png" alt="Release gates" loading="lazy"></a></p>
+<p>To say whether a gate is met:</p>
+<ol><li><strong>First</strong> write the proof in <strong>Evidence for the statement</strong> at the top of the list. The buttons stay grey until you do.</li><li>Press <strong>Say it is met</strong> or <strong>Say it is not met</strong> on the one gate it belongs to.</li></ol>
+<p>Three gates also have a <strong>System check</strong>. If you say met and the check disagrees, the gate shows <strong>said to be met, but the system check disagrees</strong> and still blocks the pilot.</p>
+<div class="table"><table><thead><tr><th>Gate</th><th>The system checks</th><th>Where to fix it</th></tr></thead><tbody><tr><td>Defects and incidents</td><td>No open critical defect, no open high or critical security incident</td><td>Defects tab; <strong>Security</strong></td></tr><tr><td>Permissions</td><td>Everyone with privileged access has an authenticator</td><td><strong>Users</strong></td></tr><tr><td>Backup</td><td>A restore test has passed</td><td><strong>Security → Backups</strong></td></tr></tbody></table></div>
+<h2 id="5-test-traceability">5. Test traceability</h2>
+<p>Shows for each area whether it has been tested: <strong>not tested</strong>, <strong>passing</strong>, <strong>failing</strong> or <strong>waived</strong>, with the number of automatic and hand tests. <strong>You can only look. There is no form here to record a test result.</strong></p>
+<p><a class="shot" href="images/pilot/07-tests.png"><img src="images/pilot/07-tests.png" alt="Test traceability" loading="lazy"></a></p>
+<h2 id="6-defects-and-feedback">6. Defects and feedback</h2>
+<p>To record a problem, type a short <strong>Title</strong>, choose <strong>Severity</strong> and <strong>Area</strong>, and press <strong>Log it</strong>. Choose <strong>CRITICAL</strong> only for something that must stop the pilot.</p>
+<p><a class="shot" href="images/pilot/08-defects.png"><img src="images/pilot/08-defects.png" alt="Defects and feedback" loading="lazy"></a></p>
+<p><strong>Start work</strong> marks an open defect as in progress.</p>
+<p><strong>To fix and close a defect:</strong></p>
+<ol><li>Press <strong>Fix or close</strong> on the defect.</li><li>Choose the <strong>Cause</strong> and write <strong>What was done, or why nothing will be</strong>.</li><li>Press <strong>Mark fixed</strong>. The defect now shows <strong>Fixed, not yet verified</strong>.</li><li>After checking that the fix works, press <strong>Verify or close</strong>, then <strong>Verified, close it</strong>. A cause must be chosen first.</li></ol>
+<p><strong>Will not fix</strong> closes a defect without a change. It is not offered for a critical defect.</p>
+<div class="table"><table><thead><tr><th>Status</th><th>Still blocks the pilot if critical?</th></tr></thead><tbody><tr><td>Open</td><td>Yes</td></tr><tr><td>Being worked on</td><td>Yes</td></tr><tr><td>Fixed, not yet verified</td><td>Yes</td></tr><tr><td>Closed: fix verified</td><td>No</td></tr><tr><td>Closed: will not be fixed</td><td>Not possible for a critical defect</td></tr></tbody></table></div>
+<p>A closed defect cannot be reopened. If the problem returns, log a new one.</p>
+<p><a class="shot" href="images/pilot/08c-closed.png"><img src="images/pilot/08c-closed.png" alt="Closed defects" loading="lazy"></a></p>
+<h2 id="7-go-pause-roll-back">7. Go, pause, roll back</h2>
+<p><a class="shot" href="images/pilot/09-decisions.png"><img src="images/pilot/09-decisions.png" alt="Go, pause, roll back" loading="lazy"></a></p>
+<p>Write <strong>Why</strong>, then press a button.</p>
+<div class="table"><table><thead><tr><th>Button</th><th>When it works</th><th>What it needs</th></tr></thead><tbody><tr><td>Propose to start</td><td>The pilot has not started</td><td>All gates met and a second person</td></tr><tr><td>Propose to expand</td><td>The pilot is running</td><td>All gates met and a second person</td></tr><tr><td>Propose to resume</td><td>The pilot is paused</td><td>All gates met and a second person</td></tr><tr><td>Pause now</td><td>The pilot is running</td><td>Takes effect <strong>at once</strong></td></tr><tr><td>Roll back now</td><td>The pilot is running or paused</td><td>Takes effect <strong>at once</strong></td></tr></tbody></table></div>
+<p>All five buttons are always shown. If one does not apply, a red message says why. <strong>Pause now</strong> and <strong>Roll back now</strong> do not ask you to confirm.</p>
+<p>A proposal appears below the buttons. A different person presses <strong>Approve</strong>, or writes a reason in <strong>Why</strong> and presses <strong>Refuse</strong>.</p>
+<h2 id="using-a-phone">Using a phone</h2>
+<p>Everything is stacked one item below another, so the scope list is long.</p>
+<img src="images/pilot/11-phone.png" alt="MVP and pilot on a phone" width="300">
+<h2 id="who-can-do-what">Who can do what</h2>
+<div class="table"><table><thead><tr><th>Action</th><th>Who</th></tr></thead><tbody><tr><td>See the screen</td><td>A role with permission to see the pilot</td></tr><tr><td>Propose a classification, log defects</td><td>A role with those permissions</td></tr><tr><td>Approve scope changes, save the set-up, say a gate is met, start or stop the pilot</td><td>A role with those permissions, signed in with two-step verification</td></tr></tbody></table></div>
+<p>At first only <strong>Tenant administrator</strong> has these permissions.</p>
+</article></main></body></html>
