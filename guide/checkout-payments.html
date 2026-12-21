@@ -46,7 +46,8 @@
 <ol><li>Whoever manages orders, a cashier included, opens the order. No refund permission is needed.</li><li>Hand the cash to the customer.</li><li>Tick <strong>I have given ₹… back to the customer in cash</strong>, then press <strong>Cancel the order</strong>.</li></ol>
 <p><a class="shot" href="images/checkout/15-cancel-cash.png"><img src="images/checkout/15-cancel-cash.png" alt="A cash order ready to cancel" loading="lazy"></a></p>
 <p>The order then shows <strong>Payment: returned to the customer</strong>. The original payment stays on record as received, and the cancellation records that it was returned. There is nothing to enter in the cashbook. If the money was taken on an earlier shift that is already closed, today's count will be short by that amount, so write that in the explanation.</p>
-<p><strong>Other payments</strong> (UPI, card, other) block cancelling. Mark each unverified one <strong>It failed</strong> first. <strong>If the money really was received, do not mark it failed.</strong> Refunding it before an invoice is not built yet; speak to your manager.</p>
+<p><strong>Other payments</strong> (UPI, card, other) block cancelling. Mark each unverified one <strong>It failed</strong> first. <strong>If the money really was received, do not mark it failed.</strong></p>
+<p><strong>A Razorpay payment</strong> (its reference starts with <code>pay_</code>) can be sent back before there is an invoice. A person who may issue refunds writes <strong>Why refund</strong> and presses <strong>Refund through Razorpay</strong>, then cancels the order. A UPI or card payment taken outside Razorpay cannot be refunded here; speak to your manager.</p>
 <h2 id="6-reconcile-with-the-bank-or-gateway">6. Reconcile with the bank or gateway</h2>
 <p>Open the <strong>Reconciliation</strong> tab.</p>
 <p><strong>Enter a settlement:</strong> open <strong>Enter what the bank or gateway settled</strong>, choose the <strong>Method</strong>, type the <strong>Settlement reference</strong> and <strong>Settlement date</strong>, then type one line for each payment or refund:</p>
@@ -57,6 +58,9 @@
 <p><a class="shot" href="images/checkout/10-reconciliation.png"><img src="images/checkout/10-reconciliation.png" alt="The reconciliation" loading="lazy"></a></p>
 <p>To close a difference, enter <strong>Why</strong> and press <strong>Accept the difference</strong>. This does not change the invoice or the payment, so find out what happened first.</p>
 <p><strong>Paid electronically, not yet settled</strong> lists money still to arrive from the bank. If it will never be settled, enter <strong>Why</strong> and press <strong>Not expected to settle</strong>.</p>
+<h3 id="razorpay">Razorpay</h3>
+<p>The <strong>Reconciliation</strong> tab has a Razorpay box when online payment is set up.</p>
+<ul><li><strong>Money received that is on no bill:</strong> Razorpay took the money, but no invoice or open order holds it. This happens when the browser closed, or the order was cancelled. Make the bill with that payment number, or write <strong>Why refund</strong> and press <strong>Refund the customer</strong>.</li><li><strong>Refunds sent through Razorpay:</strong> each shows <strong>pending</strong>, <strong>processed</strong> or <strong>failed</strong>. For one that stays pending, press <strong>Check with Razorpay</strong>. Do not send the money again by another way while it is pending.</li><li>A red line says so if the webhook is not set up.</li></ul>
 <h2 id="7-payment-methods-and-checkout-validations">7. Payment methods and checkout validations</h2>
 <p>Open the <strong>Methods and rules</strong> tab.</p>
 <p><strong>Payment methods:</strong> the table shows, for each method and channel, whether it is accepted, needs a reference and needs verification. To change one, press <strong>Change</strong>, tick the boxes, say why and press <strong>Save</strong>.</p>
