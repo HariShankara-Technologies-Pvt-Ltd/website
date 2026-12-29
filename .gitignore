@@ -26,3 +26,9 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Razorpay test payment Worker (secrets stay local)
+/payment-worker/.env
+/payment-worker/.dev.vars
+/payment-worker/node_modules/
+/payment-worker/.wrangler/
