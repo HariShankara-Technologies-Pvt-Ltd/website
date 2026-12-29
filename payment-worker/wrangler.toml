@@ -1,9 +1,0 @@
-name = "harishankara-payment-test"
-main = "src/index.js"
-compatibility_date = "2026-12-01"
-
-# RAZORPAY_KEY_ID and RAZORPAY_KEY_SECRET are never written here.
-# Local: payment-worker/.env   Live: npx wrangler secret put <NAME>
-[vars]
-AMOUNT_PAISE = "100"
-ALLOWED_ORIGINS = "https://harishankara.in,https://www.harishankara.in"
